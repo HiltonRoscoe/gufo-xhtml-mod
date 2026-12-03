@@ -1,0 +1,269 @@
+FILE references/xhtml-modularization-1.1-second-edition.html
+SECTIONS
+title		XHTML&#8482; Modularization 1.1 - Second Edition
+draft-type	title	W3C Recommendation 29 July 2010
+abstract	title	Abstract
+status	title	Status of This Document
+toc		Quick Table of Contents
+contents		Full Table of Contents
+s_intro		1. Introduction
+s_intro_whatisxhtml	s_intro	1.1. What is XHTML?
+s_intro_whatismod	s_intro	1.2. What is XHTML Modularization?
+s_intro_xhtml_mods	s_intro	1.3. Why Modularize XHTML?
+s_intro_abstract	s_intro_xhtml_mods	1.3.1. Abstract modules
+s_intro_module_implementation	s_intro_xhtml_mods	1.3.2. Module implementations
+s_intro_hybrid	s_intro_xhtml_mods	1.3.3. Hybrid document types
+s_intro_validation	s_intro_xhtml_mods	1.3.4. Validation
+s_intro_formatting	s_intro_xhtml_mods	1.3.5. Formatting Model
+a_terms		2. Terms and Definitions
+s_conform		3. Conformance Definition
+s_conform_document_type	s_conform	3.1. XHTML Host Language Document Type Conformance
+s_integration_document_type	s_conform	3.2. XHTML Integration Set Document Type Conformance
+s_conform_module	s_conform	3.3. XHTML Family Module Conformance
+s_conform_document	s_conform	3.4. XHTML Family Document Conformance
+s_conform_user_agent	s_conform	3.5. XHTML Family User Agent Conformance
+s_conform_naming_rules	s_conform	3.6. Naming Rules
+s_conform_commitment	s_conform	3.7. XHTML Module Evolution
+s_abstraction		4. Defining Abstract Modules
+sec_4.1.	s_abstraction	4.1. Syntactic Conventions
+s_common_types	s_abstraction	4.2. Content Types
+s_common_attrtypes	s_abstraction	4.3. Attribute Types
+sec_4.4.	s_abstraction	4.4. An Example Abstract Module Definition
+sec_4.4.1.	sec_4.4.	4.4.1. XHTML Skiing Module
+s_xhtmlmodules		5. XHTML Abstract Modules
+s_commonatts	s_xhtmlmodules	5.1. Attribute Collections
+sec_5.2.	s_xhtmlmodules	5.2. Core Modules
+s_structuremodule	sec_5.2.	5.2.1. Structure Module
+s_textmodule	sec_5.2.	5.2.2. Text Module
+s_hypertextmodule	sec_5.2.	5.2.3. Hypertext Module
+s_listmodule	sec_5.2.	5.2.4. List Module
+s_appletmodule	s_xhtmlmodules	5.3. Applet Module
+s_text	s_xhtmlmodules	5.4. Text Extension Modules
+s_presentationmodule	s_text	5.4.1. Presentation Module
+s_editmodule	s_text	5.4.2. Edit Module
+s_bdomodule	s_text	5.4.3. Bi-directional Text Module
+s_forms	s_xhtmlmodules	5.5. Forms Modules
+s_sformsmodule	s_forms	5.5.1. Basic Forms Module
+s_extformsmodule	s_forms	5.5.2. Forms Module
+sec_5.6.	s_xhtmlmodules	5.6. Table Modules
+s_simpletablemodule	sec_5.6.	5.6.1. Basic Tables Module
+s_tablemodule	sec_5.6.	5.6.2. Tables Module
+s_imagemodule	s_xhtmlmodules	5.7. Image Module
+s_imapmodule	s_xhtmlmodules	5.8. Client-side Image Map Module
+s_servermapmodule	s_xhtmlmodules	5.9. Server-side Image Map Module
+s_objectmodule	s_xhtmlmodules	5.10. Object Module
+s_framesmodule	s_xhtmlmodules	5.11. Frames Module
+s_targetmodule	s_xhtmlmodules	5.12. Target Module
+s_iframemodule	s_xhtmlmodules	5.13. Iframe Module
+s_intrinsiceventsmodule	s_xhtmlmodules	5.14. Intrinsic Events Module
+s_metamodule	s_xhtmlmodules	5.15. Metainformation Module
+s_scriptmodule	s_xhtmlmodules	5.16. Scripting Module
+s_stylemodule	s_xhtmlmodules	5.17. Style Sheet Module
+s_styleattributemodule	s_xhtmlmodules	5.18. Style Attribute Module
+s_linkmodule	s_xhtmlmodules	5.19. Link Module
+s_basemodule	s_xhtmlmodules	5.20. Base Module
+s_nameidentmodule	s_xhtmlmodules	5.21. Name Identification Module
+s_legacymodule	s_xhtmlmodules	5.22. Legacy Module
+a_schema_module_rules		A. Building Schema Modules
+s_schemarules_groups	a_schema_module_rules	A.1. Named Content Models
+s_module_namespace	a_schema_module_rules	A.2. Defining the Namespace of a Module
+sec_A.2.1.	s_module_namespace	A.2.1. Global and Local Element Declarations
+sec_A.2.2.	s_module_namespace	A.2.2. Global and Local Attribute Declarations
+a_import_extschemas	a_schema_module_rules	A.3. Importing External Namespace Schema Components
+a_schema_datatype_namespace	a_schema_module_rules	A.4. Datatype Definitions and Namespaces
+a_schema_redefinitions	a_schema_module_rules	A.5. Content Model Redefinitions
+a_schema_developing		B. Developing Schema with defined and extended modules
+s_dev_attrs	a_schema_developing	B.1. Defining additional attributes
+s_dev_elems	a_schema_developing	B.2. Defining additional elements
+s_dev_contentmodel	a_schema_developing	B.3. Defining the content model for a collection of modules
+sec_B.3.1.	s_dev_contentmodel	B.3.1. Integrating a stand-alone module into XHTML
+sec_B.3.2.	s_dev_contentmodel	B.3.2. Mixing a new module throughout the modules in XHTML
+sec_B.4.	a_schema_developing	B.4. Creating a new Document Type
+sec_B.4.1.	sec_B.4.	B.4.1. Creating a simple Document Type
+sec_B.4.2.	sec_B.4.	B.4.2. Creating a Language by extending XHTML
+sec_B.4.3.	sec_B.4.	B.4.3. Creating a Language by removing and replacing XHTML modules
+sec_B.4.4.	sec_B.4.	B.4.4. Creating a the new Document Type
+a_schema_module_defs		C. XHTML Schema Module Implementations
+a_character_entities	a_schema_module_defs	C.1. Character Entities
+a_schema_framework	a_schema_module_defs	C.2. XHTML Schema Modular Framework
+a_smodule_XHTML_Notations	a_schema_framework	C.2.1. XHTML Notations
+a_smodule_XHTML_Datatypes	a_schema_framework	C.2.2. XHTML Datatypes
+a_smodule_XHTML_Common_Attribute_Definitions	a_schema_framework	C.2.3. XHTML Common Attribute Definitions
+a_smodule_XHTML_Character_Entities	a_schema_framework	C.2.4. XHTML Character Entities
+a_schemaspecial	a_schema_module_defs	C.3. XHTML Module Implementations
+a_modules_basicmods	a_schemaspecial	C.3.1. XHTML Core Modules
+a_smodule_Structure	a_modules_basicmods	C.3.1.1. Structure
+a_smodule_Text	a_modules_basicmods	C.3.1.2. Text
+a_smodule_Hypertext	a_modules_basicmods	C.3.1.3. Hypertext
+a_smodule_Lists	a_modules_basicmods	C.3.1.4. Lists
+a_smodule_Applet	a_schemaspecial	C.3.2. Applet
+a_textmodule	a_schemaspecial	C.3.3. Text Modules
+a_smodule_Presentation	a_textmodule	C.3.3.1. Presentation
+a_smodule_Edit	a_textmodule	C.3.3.2. Edit
+a_smodule_Bi-directional_Text	a_textmodule	C.3.3.3. Bi-directional Text
+sec_C.3.4.	a_schemaspecial	C.3.4. Forms
+a_smodule_Basic_Forms	sec_C.3.4.	C.3.4.1. Basic Forms
+a_smodule_Forms	sec_C.3.4.	C.3.4.2. Forms
+sec_C.3.5.	a_schemaspecial	C.3.5. Tables
+a_smodule_Basic_Tables	sec_C.3.5.	C.3.5.1. Basic Tables
+a_smodule_Tables	sec_C.3.5.	C.3.5.2. Tables
+a_smodule_Image	a_schemaspecial	C.3.6. Image
+a_smodule_Client-side_Image_Map	a_schemaspecial	C.3.7. Client-side Image Map
+a_smodule_Server-side_Image_Map	a_schemaspecial	C.3.8. Server-side Image Map
+a_smodule_Object	a_schemaspecial	C.3.9. Object
+a_smodule_Frames	a_schemaspecial	C.3.10. Frames
+a_smodule_Target	a_schemaspecial	C.3.11. Target
+a_smodule_Iframe	a_schemaspecial	C.3.12. Iframe
+a_smodule_Intrinsic_Events	a_schemaspecial	C.3.13. Intrinsic Events
+a_smodule_Metainformation	a_schemaspecial	C.3.14. Metainformation
+a_smodule_Scripting	a_schemaspecial	C.3.15. Scripting
+a_smodule_Style_Sheet	a_schemaspecial	C.3.16. Style Sheet
+a_smodule_Style_Attribute	a_schemaspecial	C.3.17. Style Attribute
+a_smodule_Link	a_schemaspecial	C.3.18. Link
+a_smodule_Base	a_schemaspecial	C.3.19. Base
+a_smodule_Name_Identification	a_schemaspecial	C.3.20. Name Identification
+a_smodule_Legacy	a_schemaspecial	C.3.21. Legacy
+a_smodule_Ruby	a_schemaspecial	C.3.22. Ruby
+a_schemasupport	a_schema_module_defs	C.4. XHTML Schema Support Modules
+a_smodule_Block_Phrasal	a_schemasupport	C.4.1. Block Phrasal
+a_smodule_Block_Presentational	a_schemasupport	C.4.2. Block Presentational
+a_smodule_Block_Structural	a_schemasupport	C.4.3. Block Structural
+a_smodule_Inline_Phrasal	a_schemasupport	C.4.4. Inline Phrasal
+a_smodule_Inline_Presentational	a_schemasupport	C.4.5. Inline Presentational
+a_smodule_Inline_Structural	a_schemasupport	C.4.6. Inline Structural
+a_smodule_Param	a_schemasupport	C.4.7. Param
+a_smodule_Legacy_-_Miscellaneous	a_schemasupport	C.4.8. Legacy - Miscellaneous
+s_dtd_module_rules		D. Building DTD Modules
+s_dtdrules_PEs	s_dtd_module_rules	D.1. Parameter Entity Naming
+s_dtd_module_namespace	s_dtd_module_rules	D.2. Defining the Namespace of a Module
+qnames	s_dtd_module_namespace	D.2.1. Qualified Names sub-module
+declaration	s_dtd_module_namespace	D.2.2. Declaration sub-module(s)
+stand_alone	s_dtd_module_namespace	D.2.3. Using the module as a stand-alone DTD
+sec_D.2.4.	s_dtd_module_namespace	D.2.4. Namespace Idiosyncrasies
+s_developingdtds		E. Developing DTDs with defined and extended modules
+s_dtd_dev_attrs	s_developingdtds	E.1. Defining additional attributes
+s_dtd_dev_elems	s_developingdtds	E.2. Defining additional elements
+s_dtd_dev_contentmodel	s_developingdtds	E.3. Defining the content model for a collection of modules
+sec_E.3.1.	s_dtd_dev_contentmodel	E.3.1. Integrating a stand-alone module into XHTML
+sec_E.3.2.	s_dtd_dev_contentmodel	E.3.2. Mixing a new module throughout the modules in XHTML
+sec_E.4.	s_developingdtds	E.4. Creating a new DTD
+sec_E.4.1.	sec_E.4.	E.4.1. Creating a simple DTD
+sec_E.4.2.	sec_E.4.	E.4.2. Creating a DTD by extending XHTML
+sec_E.4.3.	sec_E.4.	E.4.3. Creating a DTD by removing and replacing XHTML modules
+sec_E.4.4.	sec_E.4.	E.4.4. Creating a new DTD
+sec_E.5.	s_developingdtds	E.5. Using the new DTD
+a_dtd_module_defs		F. XHTML DTD Module Implementations
+a_dtd_xhtml_character_entities	a_dtd_module_defs	F.1. XHTML Character Entities
+a_module_XHTML_Latin_1_Character_Entities	a_dtd_xhtml_character_entities	F.1.1. XHTML Latin 1 Character Entities
+a_module_XHTML_Special_Characters	a_dtd_xhtml_character_entities	F.1.2. XHTML Special Characters
+a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters	a_dtd_xhtml_character_entities	F.1.3. XHTML Mathematical, Greek, and Symbolic Characters
+a_dtd_xhtml_framework	a_dtd_module_defs	F.2. XHTML Modular Framework
+a_module_XHTML_Base_Architecture	a_dtd_xhtml_framework	F.2.1. XHTML Base Architecture
+a_module_XHTML_Notations	a_dtd_xhtml_framework	F.2.2. XHTML Notations
+a_module_XHTML_Datatypes	a_dtd_xhtml_framework	F.2.3. XHTML Datatypes
+a_module_XHTML_Common_Attribute_Definitions	a_dtd_xhtml_framework	F.2.4. XHTML Common Attribute Definitions
+a_module_XHTML_Qualified_Names	a_dtd_xhtml_framework	F.2.5. XHTML Qualified Names
+a_module_XHTML_Character_Entities	a_dtd_xhtml_framework	F.2.6. XHTML Character Entities
+a_dtd_dtdspecial	a_dtd_module_defs	F.3. XHTML Module Implementations
+a_dtd_modules_basicmods	a_dtd_dtdspecial	F.3.1. XHTML Core Modules
+a_module_Structure	a_dtd_modules_basicmods	F.3.1.1. Structure
+a_module_Text	a_dtd_modules_basicmods	F.3.1.2. Text
+a_module_Hypertext	a_dtd_modules_basicmods	F.3.1.3. Hypertext
+a_module_Lists	a_dtd_modules_basicmods	F.3.1.4. Lists
+a_module_Applet	a_dtd_dtdspecial	F.3.2. Applet
+a_dtd_textmodule	a_dtd_dtdspecial	F.3.3. Text Modules
+a_module_Presentation	a_dtd_textmodule	F.3.3.1. Presentation
+a_module_Edit	a_dtd_textmodule	F.3.3.2. Edit
+a_module_Bi-directional_Text	a_dtd_textmodule	F.3.3.3. Bi-directional Text
+sec_F.3.4.	a_dtd_dtdspecial	F.3.4. Forms
+a_module_Basic_Forms	sec_F.3.4.	F.3.4.1. Basic Forms
+a_module_Forms	sec_F.3.4.	F.3.4.2. Forms
+sec_F.3.5.	a_dtd_dtdspecial	F.3.5. Tables
+a_module_Basic_Tables	sec_F.3.5.	F.3.5.1. Basic Tables
+a_module_Tables	sec_F.3.5.	F.3.5.2. Tables
+a_module_Image	a_dtd_dtdspecial	F.3.6. Image
+a_module_Client-side_Image_Map	a_dtd_dtdspecial	F.3.7. Client-side Image Map
+a_module_Server-side_Image_Map	a_dtd_dtdspecial	F.3.8. Server-side Image Map
+a_module_Object	a_dtd_dtdspecial	F.3.9. Object
+a_module_Frames	a_dtd_dtdspecial	F.3.10. Frames
+a_module_Target	a_dtd_dtdspecial	F.3.11. Target
+a_module_Iframe	a_dtd_dtdspecial	F.3.12. Iframe
+a_module_Intrinsic_Events	a_dtd_dtdspecial	F.3.13. Intrinsic Events
+a_module_Metainformation	a_dtd_dtdspecial	F.3.14. Metainformation
+a_module_Scripting	a_dtd_dtdspecial	F.3.15. Scripting
+a_module_Style_Sheet	a_dtd_dtdspecial	F.3.16. Style Sheet
+a_module_Style_Attribute	a_dtd_dtdspecial	F.3.17. Style Attribute
+a_module_Link	a_dtd_dtdspecial	F.3.18. Link
+a_module_Base	a_dtd_dtdspecial	F.3.19. Base
+a_module_Name_Identification	a_dtd_dtdspecial	F.3.20. Name Identification
+a_module_Legacy	a_dtd_dtdspecial	F.3.21. Legacy
+a_dtdsupport	a_dtd_module_defs	F.4. XHTML DTD Support Modules
+a_module_Block_Phrasal	a_dtdsupport	F.4.1. Block Phrasal
+a_module_Block_Presentational	a_dtdsupport	F.4.2. Block Presentational
+a_module_Block_Structural	a_dtdsupport	F.4.3. Block Structural
+a_module_Inline_Phrasal	a_dtdsupport	F.4.4. Inline Phrasal
+a_module_Inline_Presentational	a_dtdsupport	F.4.5. Inline Presentational
+a_module_Inline_Structural	a_dtdsupport	F.4.6. Inline Structural
+a_module_Param	a_dtdsupport	F.4.7. Param
+a_module_Legacy_Redeclarations	a_dtdsupport	F.4.8. Legacy Redeclarations
+a_refs		G. References
+a_normrefs	a_refs	G.1. Normative References
+a_inforefs	a_refs	G.2. Informative References
+s_intro_design		H. Design Goals
+s_intro_requirements	s_intro_design	H.1. Requirements
+s_req_granularity	s_intro_requirements	H.1.1. Granularity
+s_req_composibility	s_intro_requirements	H.1.2. Composibility
+s_req_easeofuse	s_intro_requirements	H.1.3. Ease of Use
+s_req_compatibility	s_intro_requirements	H.1.4. Compatibility
+s_req_conformance	s_intro_requirements	H.1.5. Conformance
+a_acks		J. Acknowledgements
+a_changes		I. Changes from XHTML Modularization 1.0
+PRODUCTIONS
+PROVISIONS
+s_conform	MUST	The keywords "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC2119] .
+s_conform_document_type	MUST	Such a document type is "XHTML Host Language Conforming" when it meets the following criteria: The document type MUST be defined using one of the implementation methods defined by the W3C.
+s_conform_document_type	MUST	The schema which defines the document type MUST have a unique identifier as defined in Naming Rules that begins with the character sequence " XHTML ".
+s_conform_document_type	MUST	However, these MUST be in their own XML namespace [XMLNAMES] .
+s_conform_document_type	SHOULD	If additional elements are defined by a module, the attributes defined in included XHTML modules are available for use on those elements, but SHOULD be referenced using their namespace-qualified identifier (e.g., xhtml:class).
+s_integration_document_type	MUST	Such a document type is "XHTML Integration Set Conforming" when it meets the following criteria: The document type MUST be defined using one of the implementation methods defined by the W3C.
+s_integration_document_type	MUST	The schema that defines the document type MUST have a unique identifier as defined in Naming Rules .
+s_integration_document_type	MUST	This identifier MUST contain the character sequence "XHTML", but MUST NOT start with that character sequence.
+s_integration_document_type	MUST	The schema which defines the document type MUST include, at a minimum, the Hypertext, Text, and List modules defined in this specification.
+s_integration_document_type	MUST	For each of the W3C-defined modules that are included, all of the elements, attributes, types of attributes (including any required enumerated lists), and any required minimal content models MUST be included (and optionally extended) in the document type's content model.
+s_integration_document_type	MUST	When content models are extended, all of the elements and attributes (along with their types or any required enumerated value lists) required in the original content model MUST continue to be required.
+s_integration_document_type	MAY	The schema that defines the document type MAY define additional elements and attributes.
+s_integration_document_type	MUST	However, these MUST be in their own XML namespace [XMLNAMES] .
+s_integration_document_type	SHOULD	If additional elements are defined by a module, the attributes defined in included XHTML modules are available for use on those elements, but SHOULD be referenced using their namespace-qualified identifier (e.g., xhtml:class).
+s_conform_module	MUST	A module conforms to this specification when it meets all of the following criteria: The document type MUST be defined using one of the implementation methods defined by the W3C.
+s_conform_module	MUST	The schema that defines the module MUST have a unique identifier as defined in Naming Rules .
+s_conform_module	MUST	When the module is defined using an XML DTD, the module MUST isolate its parameter entity names through the use of unique prefixes or other, similar methods.
+s_conform_module	MUST	The module definition MUST have a prose definition that describes the syntactic and semantic requirements of the elements, attributes, and/or content models that it declares.
+s_conform_module	MUST	For the avoidance of doubt, if there is any discrepancy between the prose definition of a module and its schema implementation(s), the prose definition MUST take precedence.
+s_conform_module	MUST NOT	The module definition MUST NOT reuse any element names that are defined in other W3C-defined modules, except when the content model and semantics of those elements are either identical to the original or an extension of the original, or when the reused element names are within their own XML namespace (see below).
+s_conform_module	MUST	The module definition's elements and attributes MUST be part of an XML namespace [XMLNAMES] .
+s_conform_module	MUST NOT	If the module is defined by an organization other than the W3C, this namespace MUST NOT be the same as the namespace in which other W3C modules are defined.
+s_conform_user_agent	MUST	A conforming user agent must meet all of the following criteria (as defined in [XHTML1] ): In order to be consistent with the XML 1.0 Recommendation [XML] , the user agent MUST parse and evaluate an XHTML document for well-formedness.
+s_conform_user_agent	MUST	If the user agent claims to be a validating user agent, it MUST also validate documents against their referenced schemas.
+s_conform_user_agent	MUST	When the user agent claims to support facilities defined within this specification or required by this specification through normative reference, it MUST do so in ways consistent with the facilities' definition.
+s_conform_user_agent	MUST	When a user agent processes an XHTML document as generic [XML] , it MUST recognize only attributes of type ID (e.g., the id attribute on most XHTML elements) as fragment identifiers.
+s_conform_user_agent	MUST	If a user agent encounters an element it does not recognize, it MUST continue to process the children of that element.
+s_conform_user_agent	MUST	If a user agent encounters an attribute it does not recognize, it MUST ignore the entire attribute specification (i.e., the attribute and its value).
+s_conform_user_agent	SHOULD	If it encounters an entity reference (other than one of the predefined entities) for which the user agent has processed no declaration (which could happen if the declaration is in the external subset which the user agent hasn't read), the entity reference SHOULD be rendered as the characters (starting with the ampersand and ending with the semi-colon) that make up the entity reference.
+s_conform_user_agent	SHOULD	When rendering content, user agents that encounter characters or character entity references that are recognized but not renderable SHOULD display the document in such a way that it is obvious to the user that normal rendering has not taken place.
+a_smodule_Presentation	REQUIRED	<?xml version="1.0" encoding="UTF-8"?> <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" xmlns:xh11d="http://www.w3.org/1999/xhtml/datatypes/" > <xs:import namespace="http://www.w3.org/1999/xhtml/datatypes/" schemaLocation="xhtml-datatypes-1.xsd" /> <xs:annotation> <xs:documentation> This is the XML Schema Presentation module for XHTML This is a REQUIRED module.
+a_module_Applet	REQUIRED	--> <!ENTITY % applet.element "INCLUDE" > <![%applet.element;[ <!ENTITY % applet.content "( #PCDATA | %param.qname; | %Flow.mix; )*" > <!ENTITY % applet.qname "applet" > <!ELEMENT % applet.qname ; %applet.content; > <!-- end of applet.element -->]]> <!ENTITY % applet.attlist "INCLUDE" > <![%applet.attlist;[ <!ATTLIST % applet.qname ; %Core.attrib; alt %Text.datatype; #REQUIRED archive CDATA #IMPLIED code CDATA #IMPLIED codebase %URI.datatype; #IMPLIED object CDATA #IMPLIED width %Length.datatype; #REQUIRED height %Length.datatype; #REQUIRED > <!-- end of applet.attlist -->]]> <!-- end of xhtml-applet-1.mod -->
+a_module_Bi-directional_Text	REQUIRED	--> <!ENTITY % bdo.element "INCLUDE" > <![%bdo.element;[ <!ENTITY % bdo.content "( #PCDATA | %Inline.mix; )*" > <!ENTITY % bdo.qname "bdo" > <!ELEMENT % bdo.qname ; %bdo.content; > <!-- end of bdo.element -->]]> <!ENTITY % bdo.attlist "INCLUDE" > <![%bdo.attlist;[ <!ATTLIST % bdo.qname ; %Core.attrib; %lang.attrib; dir ( ltr | rtl ) #REQUIRED > ]]> <!-- end of xhtml-bdo-1.mod -->
+a_module_Basic_Forms	REQUIRED	--> <!ENTITY % form.element "INCLUDE" > <![%form.element;[ <!ENTITY % form.content "( %BlkNoForm.mix; )+" > <!ELEMENT % form.qname ; %form.content; > <!-- end of form.element -->]]> <!ENTITY % form.attlist "INCLUDE" > <![%form.attlist;[ <!ATTLIST % form.qname ; %Common.attrib; action %URI.datatype; #REQUIRED method ( get | post ) 'get' name CDATA #IMPLIED enctype %ContentType.datatype; 'application/x-www-form-urlencoded' > <!-- end of form.attlist -->]]> <!-- label: Form Field Label Text ......................
+a_module_Basic_Forms	REQUIRED	--> <!ENTITY % textarea.element "INCLUDE" > <![%textarea.element;[ <!ENTITY % textarea.content "( #PCDATA )" > <!ELEMENT % textarea.qname ; %textarea.content; > <!-- end of textarea.element -->]]> <!ENTITY % textarea.attlist "INCLUDE" > <![%textarea.attlist;[ <!ATTLIST % textarea.qname ; %Common.attrib; name CDATA #IMPLIED rows %Number.datatype; #REQUIRED cols %Number.datatype; #REQUIRED tabindex %Number.datatype; #IMPLIED accesskey %Character.datatype; #IMPLIED > <!-- end of textarea.attlist -->]]> <!-- end of xhtml-basic-form-1.mod -->
+a_module_Forms	REQUIRED	--> <!ENTITY % form.element "INCLUDE" > <![%form.element;[ <!ENTITY % form.content "( %BlkNoForm.mix; | %fieldset.qname; )+" > <!ELEMENT % form.qname ; %form.content; > <!-- end of form.element -->]]> <!ENTITY % form.attlist "INCLUDE" > <![%form.attlist;[ <!ATTLIST % form.qname ; %Common.attrib; action %URI.datatype; #REQUIRED method ( get | post ) 'get' name CDATA #IMPLIED enctype %ContentType.datatype; 'application/x-www-form-urlencoded' accept-charset %Charsets.datatype; #IMPLIED accept %ContentTypes.datatype; #IMPLIED > <!-- end of form.attlist -->]]> <!-- label: Form Field Label Text ......................
+a_module_Forms	REQUIRED	--> <!ENTITY % optgroup.element "INCLUDE" > <![%optgroup.element;[ <!ENTITY % optgroup.content "( %option.qname; )+" > <!ELEMENT % optgroup.qname ; %optgroup.content; > <!-- end of optgroup.element -->]]> <!ENTITY % optgroup.attlist "INCLUDE" > <![%optgroup.attlist;[ <!ATTLIST % optgroup.qname ; %Common.attrib; disabled ( disabled ) #IMPLIED label %Text.datatype; #REQUIRED > <!-- end of optgroup.attlist -->]]> <!-- option: Selectable Choice .........................
+a_module_Forms	REQUIRED	--> <!ENTITY % textarea.element "INCLUDE" > <![%textarea.element;[ <!ENTITY % textarea.content "( #PCDATA )" > <!ELEMENT % textarea.qname ; %textarea.content; > <!-- end of textarea.element -->]]> <!ENTITY % textarea.attlist "INCLUDE" > <![%textarea.attlist;[ <!ATTLIST % textarea.qname ; %Common.attrib; name CDATA #IMPLIED rows %Number.datatype; #REQUIRED cols %Number.datatype; #REQUIRED disabled ( disabled ) #IMPLIED readonly ( readonly ) #IMPLIED tabindex %Number.datatype; #IMPLIED accesskey %Character.datatype; #IMPLIED > <!-- end of textarea.attlist -->]]> <!-- fieldset: Form Control Group ......................
+a_module_Image	REQUIRED	--> <!ENTITY % img.element "INCLUDE" > <![%img.element;[ <!ENTITY % img.content "EMPTY" > <!ENTITY % img.qname "img" > <!ELEMENT % img.qname ; %img.content; > <!-- end of img.element -->]]> <!ENTITY % img.attlist "INCLUDE" > <![%img.attlist;[ <!ATTLIST % img.qname ; %Common.attrib; src %URI.datatype; #REQUIRED alt %Text.datatype; #REQUIRED longdesc %URI.datatype; #IMPLIED name CDATA #IMPLIED height %Length.datatype; #IMPLIED width %Length.datatype; #IMPLIED > <!-- end of img.attlist -->]]> <!-- end of xhtml-image-1.mod -->
+a_module_Client-side_Image_Map	REQUIRED	These can be placed in the same document or grouped in a separate document, although the latter isn't widely supported --> <!ENTITY % area.element "INCLUDE" > <![%area.element;[ <!ENTITY % area.content "EMPTY" > <!ENTITY % area.qname "area" > <!ELEMENT % area.qname ; %area.content; > <!-- end of area.element -->]]> <!ENTITY % Shape.datatype "( rect | circle | poly | default )"> <!ENTITY % Coords.datatype "CDATA" > <!ENTITY % area.attlist "INCLUDE" > <![%area.attlist;[ <!ATTLIST % area.qname ; %Common.attrib; href %URI.datatype; #IMPLIED shape %Shape.datatype; 'rect' coords %Coords.datatype; #IMPLIED nohref ( nohref ) #IMPLIED alt %Text.datatype; #REQUIRED tabindex %Number.datatype; #IMPLIED accesskey %Character.datatype; #IMPLIED > <!-- end of area.attlist -->]]> <!-- modify anchor attribute definition list to allow for client-side image maps --> <!ATTLIST % a.qname ; shape %Shape.datatype; 'rect' coords %Coords.datatype; #IMPLIED > <!-- modify img attribute definition list to allow for client-side image maps --> <!ATTLIST % img.qname ; usemap %URIREF.datatype; #IMPLIED > <!-- modify form input attribute definition list to allow for client-side image maps --> <!ATTLIST % input.qname ; usemap %URIREF.datatype; #IMPLIED > <!-- modify object attribute definition list to allow for client-side image maps --> <!ATTLIST % object.qname ; usemap %URIREF.datatype; #IMPLIED > <!-- 'usemap' points to the 'id' attribute of a <map> element, which must be in the same document; support for external document maps was not widely supported in HTML and is eliminated in XHTML.
+a_module_Client-side_Image_Map	REQUIRED	--> <!ENTITY % map.element "INCLUDE" > <![%map.element;[ <!ENTITY % map.content "(( %Block.mix; ) | %area.qname; )+" > <!ENTITY % map.qname "map" > <!ELEMENT % map.qname ; %map.content; > <!-- end of map.element -->]]> <!ENTITY % map.attlist "INCLUDE" > <![%map.attlist;[ <!ATTLIST % map.qname ; %XHTML.xmlns.attrib; id ID #REQUIRED %class.attrib; %title.attrib; %Core.extra.attrib; %I18n.attrib; %Events.attrib; > <!-- end of map.attlist -->]]> <!-- end of xhtml-csismap-1.mod -->
+a_module_Metainformation	REQUIRED	--> <!ENTITY % meta.element "INCLUDE" > <![%meta.element;[ <!ENTITY % meta.content "EMPTY" > <!ENTITY % meta.qname "meta" > <!ELEMENT % meta.qname ; %meta.content; > <!-- end of meta.element -->]]> <!ENTITY % meta.attlist "INCLUDE" > <![%meta.attlist;[ <!ATTLIST % meta.qname ; %XHTML.xmlns.attrib; %I18n.attrib; http-equiv NMTOKEN #IMPLIED name NMTOKEN #IMPLIED content CDATA #REQUIRED scheme CDATA #IMPLIED > <!-- end of meta.attlist -->]]> <!-- end of xhtml-meta-1.mod -->
+a_module_Scripting	REQUIRED	--> <!ENTITY % script.element "INCLUDE" > <![%script.element;[ <!ENTITY % script.content "( #PCDATA )" > <!ENTITY % script.qname "script" > <!ELEMENT % script.qname ; %script.content; > <!-- end of script.element -->]]> <!ENTITY % script.attlist "INCLUDE" > <![%script.attlist;[ <!ATTLIST % script.qname ; %XHTML.xmlns.attrib; %id.attrib; xml:space ( preserve ) #FIXED 'preserve' charset %Charset.datatype; #IMPLIED type %ContentType.datatype; #REQUIRED src %URI.datatype; #IMPLIED defer ( defer ) #IMPLIED > <!-- end of script.attlist -->]]> <!-- noscript: No-Script Alternate Content .............
+a_module_Style_Sheet	REQUIRED	--> <!ENTITY % style.element "INCLUDE" > <![%style.element;[ <!ENTITY % style.content "( #PCDATA )" > <!ENTITY % style.qname "style" > <!ELEMENT % style.qname ; %style.content; > <!-- end of style.element -->]]> <!ENTITY % style.attlist "INCLUDE" > <![%style.attlist;[ <!ATTLIST % style.qname ; %XHTML.xmlns.attrib; %id.attrib; %title.attrib; %I18n.attrib; xml:space ( preserve ) #FIXED 'preserve' type %ContentType.datatype; #REQUIRED media %MediaDesc.datatype; #IMPLIED > <!-- end of style.attlist -->]]> <!-- end of xhtml-style-1.mod -->
+a_module_Base	REQUIRED	--> <!ENTITY % base.element "INCLUDE" > <![%base.element;[ <!ENTITY % base.content "EMPTY" > <!ENTITY % base.qname "base" > <!ELEMENT % base.qname ; %base.content; > <!-- end of base.element -->]]> <!ENTITY % base.attlist "INCLUDE" > <![%base.attlist;[ <!ATTLIST % base.qname ; %XHTML.xmlns.attrib; href %URI.datatype; #REQUIRED > <!-- end of base.attlist -->]]> <!ENTITY % head.content "( %HeadOpts.mix;, ( ( %title.qname;, %HeadOpts.mix;, ( %base.qname;, %HeadOpts.mix; )?
+a_module_Legacy	REQUIRED	--> <!ENTITY % basefont.element "INCLUDE" > <![%basefont.element;[ <!ENTITY % basefont.content "EMPTY" > <!ENTITY % basefont.qname "basefont" > <!ELEMENT % basefont.qname ; %basefont.content; > <!-- end of basefont.element -->]]> <!ENTITY % basefont.attlist "INCLUDE" > <![%basefont.attlist;[ <!ATTLIST % basefont.qname ; %id.attrib; size CDATA #REQUIRED color %Color.datatype; #IMPLIED face CDATA #IMPLIED > <!-- end of basefont.attlist -->]]> <!-- center: Center Alignment .........................
+a_module_Param	REQUIRED	--> <!ENTITY % param.element "INCLUDE" > <![%param.element;[ <!ENTITY % param.content "EMPTY" > <!ENTITY % param.qname "param" > <!ELEMENT % param.qname ; %param.content; > <!-- end of param.element -->]]> <!ENTITY % param.attlist "INCLUDE" > <![%param.attlist;[ <!ATTLIST % param.qname ; %XHTML.xmlns.attrib; %id.attrib; name CDATA #REQUIRED value CDATA #IMPLIED valuetype ( data | ref | object ) 'data' type %ContentType.datatype; #IMPLIED > <!-- end of param.attlist -->]]> <!-- end of xhtml-param-1.mod -->

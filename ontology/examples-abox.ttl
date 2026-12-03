@@ -1,0 +1,52 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Examples. Specific document types are punned: each is an instance of the
+# document-type powertype and a subclass of the document class. Both facets
+# are asserted. HermiT does not infer one from the other, and the categorization
+# shape reads the asserted graph.
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#examples> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> ;
+    rdfs:label "XHTML modularization examples"@en .
+
+xhtmlmod:recommendation a xhtmlmod:ModularizationRecommendation ;
+    markup:defines xhtmlmod:modularizationLanguage ;
+    rdfs:label "XHTML Modularization 1.1 (Second Edition)"@en .
+
+xhtmlmod:modularizationLanguage a xhtmlmod:ModularizationLanguage ;
+    rdfs:label "XHTML modularization"@en .
+
+xhtmlmod:ExampleHostType a owl:Class , gufo:SubKind , xhtmlmod:HostLanguageDocumentType , xhtmlmod:DocumentType ;
+    rdfs:subClassOf xhtmlmod:Document , xhtmlmod:FamilyDocument ;
+    xhtmlmod:includesModule xhtmlmod:StructureModule , xhtmlmod:HypertextModule , xhtmlmod:TextModule , xhtmlmod:ListModule ;
+    xhtmlmod:definedUsing xhtmlmod:XmlSchemaMethod ;
+    rdfs:label "example host-language document type"@en .
+
+xhtmlmod:ExampleIntegrationType a owl:Class , gufo:SubKind , xhtmlmod:IntegrationSetDocumentType , xhtmlmod:DocumentType ;
+    rdfs:subClassOf xhtmlmod:Document , xhtmlmod:IntegrationSetDocument ;
+    xhtmlmod:includesModule xhtmlmod:HypertextModule , xhtmlmod:TextModule , xhtmlmod:ListModule ;
+    xhtmlmod:definedUsing xhtmlmod:XmlDtdMethod ;
+    rdfs:label "example integration-set document type"@en .
+
+xhtmlmod:sampleDocument a xhtmlmod:ExampleHostType ;
+    xhtmlmod:hasDocumentElement xhtmlmod:sampleHtml ;
+    xhtmlmod:hasDocumentType xhtmlmod:ExampleHostType ;
+    rdfs:label "sample family document"@en .
+
+xhtmlmod:sampleHtml a xhtmlmod:Html ;
+    xhtmlmod:hasChild xhtmlmod:sampleHead , xhtmlmod:sampleBody ;
+    rdfs:label "sample html element"@en .
+
+xhtmlmod:sampleHead a xhtmlmod:Head ;
+    xhtmlmod:hasChild xhtmlmod:sampleTitle ;
+    rdfs:label "sample head element"@en .
+
+xhtmlmod:sampleBody a xhtmlmod:Body ;
+    rdfs:label "sample body element"@en .
+
+xhtmlmod:sampleTitle a xhtmlmod:Title ;
+    rdfs:label "sample title element"@en .

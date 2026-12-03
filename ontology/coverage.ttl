@@ -1,0 +1,900 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#coverage> a owl:Ontology ;
+    dc:title "gUFO-XHTML Modularization 1.1 (Second Edition) clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-draft-type> a cov:ClauseCoverage ;
+    cov:clauseNumber "draft-type" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModularizationRecommendation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-abstract> a cov:ClauseCoverage ;
+    cov:clauseNumber "abstract" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModularizationRecommendation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-status> a cov:ClauseCoverage ;
+    cov:clauseNumber "status" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModularizationRecommendation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-toc> a cov:ClauseCoverage ;
+    cov:clauseNumber "toc" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The section is a navigation listing of headings. It states no construct of the language." .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-contents> a cov:ClauseCoverage ;
+    cov:clauseNumber "contents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The section is a full navigation listing of headings. It states no construct of the language." .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intro_whatisxhtml> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intro_whatisxhtml" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#XhtmlFamily> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intro_whatismod> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intro_whatismod" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModularizationLanguage> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intro_abstract> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intro_abstract" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#AbstractModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intro_module_implementation> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intro_module_implementation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleImplementation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intro_hybrid> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intro_hybrid" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#HybridDocumentType> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intro_validation> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intro_validation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intro_formatting> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intro_formatting" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#FormattingSeparation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_terms> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_terms" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#DefinedTerm> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_conform> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_conform" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#RequirementKeywordReading> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_conform_document_type> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_conform_document_type" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#HostLanguageDocumentType> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_integration_document_type> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_integration_document_type" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#IntegrationSetDocumentType> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_conform_module> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_conform_module" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#FamilyModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_conform_document> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_conform_document" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#FamilyDocument> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_conform_user_agent> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_conform_user_agent" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_conform_naming_rules> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_conform_naming_rules" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_conform_commitment> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_conform_commitment" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_4.1.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_4.1." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ContentModelNotation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_common_types> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_common_types" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ContentType> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_common_attrtypes> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_common_attrtypes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#AttributeDatatype> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_4.4.1.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_4.4.1." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#SkiingModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_commonatts> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_commonatts" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#AttributeCollection> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_structuremodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_structuremodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#StructureModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_textmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_textmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#TextModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_hypertextmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_hypertextmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#HypertextModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_listmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_listmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ListModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_appletmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_appletmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#AppletModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_presentationmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_presentationmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#PresentationModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_editmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_editmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#EditModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_bdomodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_bdomodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#BidiModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_sformsmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_sformsmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#BasicFormsModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_extformsmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_extformsmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#FormsModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_simpletablemodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_simpletablemodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#BasicTablesModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_tablemodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_tablemodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#TablesModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_imagemodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_imagemodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ImageModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_imapmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_imapmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ClientSideImageMapModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_servermapmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_servermapmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ServerSideImageMapModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_objectmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_objectmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ObjectModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_framesmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_framesmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#FramesModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_targetmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_targetmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#TargetModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_iframemodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_iframemodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#IframeModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_intrinsiceventsmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_intrinsiceventsmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#IntrinsicEventsModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_metamodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_metamodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#MetainformationModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_scriptmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_scriptmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ScriptingModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_stylemodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_stylemodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#StyleSheetModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_styleattributemodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_styleattributemodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#StyleAttributeModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_linkmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_linkmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#LinkModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_basemodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_basemodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#BaseModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_nameidentmodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_nameidentmodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#NameIdentificationModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_legacymodule> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_legacymodule" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#LegacyModule> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_schemarules_groups> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_schemarules_groups" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_schemarules_groups> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_A.2.1.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_A.2.1." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_A.2.1.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_A.2.2.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_A.2.2." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_A.2.2.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_import_extschemas> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_import_extschemas" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_a_import_extschemas> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_schema_datatype_namespace> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_schema_datatype_namespace" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_a_schema_datatype_namespace> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_schema_redefinitions> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_schema_redefinitions" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_a_schema_redefinitions> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_dev_attrs> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_dev_attrs" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dev_attrs> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_dev_elems> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_dev_elems" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dev_elems> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_B.3.1.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_B.3.1." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.3.1.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_B.3.2.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_B.3.2." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.3.2.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_B.4.1.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_B.4.1." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.1.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_B.4.2.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_B.4.2." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.2.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_B.4.3.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_B.4.3." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.3.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_B.4.4.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_B.4.4." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.4.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_character_entities> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_character_entities" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_character_entities> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_XHTML_Notations> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_XHTML_Notations" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Notations> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_XHTML_Datatypes> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_XHTML_Datatypes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Datatypes> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_XHTML_Common_Attribute_Definitions> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_XHTML_Common_Attribute_Definitions" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Common_Attribute_Definitions> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_XHTML_Character_Entities> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_XHTML_Character_Entities" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Character_Entities> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Structure> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Structure" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Structure> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Text> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Text" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Text> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Hypertext> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Hypertext" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Hypertext> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Lists> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Lists" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Lists> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Applet> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Applet" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Applet> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Presentation> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Presentation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Presentation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Edit> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Edit" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Edit> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Bi-directional_Text> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Bi-directional_Text" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Bi-directional_Text> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Basic_Forms> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Basic_Forms" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Basic_Forms> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Forms> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Forms" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Forms> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Basic_Tables> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Basic_Tables" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Basic_Tables> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Tables> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Tables" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Tables> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Image> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Image" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Image> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Client-side_Image_Map> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Client-side_Image_Map" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Client-side_Image_Map> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Server-side_Image_Map> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Server-side_Image_Map" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Server-side_Image_Map> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Object> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Object" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Object> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Frames> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Frames" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Frames> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Target> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Target" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Target> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Iframe> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Iframe" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Iframe> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Intrinsic_Events> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Intrinsic_Events" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Intrinsic_Events> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Metainformation> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Metainformation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Metainformation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Scripting> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Scripting" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Scripting> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Style_Sheet> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Style_Sheet" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Style_Sheet> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Style_Attribute> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Style_Attribute" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Style_Attribute> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Link> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Link" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Link> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Base> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Base" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Base> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Name_Identification> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Name_Identification" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Name_Identification> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Legacy> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Legacy" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Legacy> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Ruby> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Ruby" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Ruby> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Block_Phrasal> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Block_Phrasal" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Block_Phrasal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Block_Presentational> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Block_Presentational" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Block_Presentational> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Block_Structural> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Block_Structural" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Block_Structural> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Inline_Phrasal> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Inline_Phrasal" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Inline_Phrasal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Inline_Presentational> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Inline_Presentational" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Inline_Presentational> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Inline_Structural> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Inline_Structural" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Inline_Structural> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Param> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Param" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Param> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_smodule_Legacy_-_Miscellaneous> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_smodule_Legacy_-_Miscellaneous" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Legacy_-_Miscellaneous> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_dtdrules_PEs> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_dtdrules_PEs" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dtdrules_PEs> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-qnames> a cov:ClauseCoverage ;
+    cov:clauseNumber "qnames" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_qnames> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-declaration> a cov:ClauseCoverage ;
+    cov:clauseNumber "declaration" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_declaration> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-stand_alone> a cov:ClauseCoverage ;
+    cov:clauseNumber "stand_alone" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_stand_alone> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_D.2.4.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_D.2.4." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_D.2.4.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_dtd_dev_attrs> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_dtd_dev_attrs" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dtd_dev_attrs> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_dtd_dev_elems> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_dtd_dev_elems" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dtd_dev_elems> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_E.3.1.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_E.3.1." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.3.1.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_E.3.2.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_E.3.2." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.3.2.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_E.4.1.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_E.4.1." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.1.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_E.4.2.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_E.4.2." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.2.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_E.4.3.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_E.4.3." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.3.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_E.4.4.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_E.4.4." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.4.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-sec_E.5.> a cov:ClauseCoverage ;
+    cov:clauseNumber "sec_E.5." ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.5.> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Latin_1_Character_Entities> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Latin_1_Character_Entities" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Latin_1_Character_Entities> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Special_Characters> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Special_Characters" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Special_Characters> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Base_Architecture> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Base_Architecture" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Base_Architecture> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Notations> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Notations" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Notations> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Datatypes> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Datatypes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Datatypes> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Common_Attribute_Definitions> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Common_Attribute_Definitions" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Common_Attribute_Definitions> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Qualified_Names> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Qualified_Names" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Qualified_Names> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_XHTML_Character_Entities> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_XHTML_Character_Entities" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Character_Entities> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Structure> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Structure" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Structure> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Text> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Text" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Text> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Hypertext> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Hypertext" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Hypertext> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Lists> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Lists" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Lists> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Applet> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Applet" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Applet> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Presentation> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Presentation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Presentation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Edit> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Edit" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Edit> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Bi-directional_Text> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Bi-directional_Text" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Bi-directional_Text> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Basic_Forms> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Basic_Forms" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Basic_Forms> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Forms> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Forms" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Forms> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Basic_Tables> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Basic_Tables" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Basic_Tables> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Tables> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Tables" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Tables> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Image> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Image" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Image> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Client-side_Image_Map> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Client-side_Image_Map" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Client-side_Image_Map> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Server-side_Image_Map> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Server-side_Image_Map" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Server-side_Image_Map> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Object> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Object" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Object> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Frames> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Frames" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Frames> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Target> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Target" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Target> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Iframe> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Iframe" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Iframe> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Intrinsic_Events> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Intrinsic_Events" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Intrinsic_Events> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Metainformation> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Metainformation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Metainformation> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Scripting> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Scripting" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Scripting> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Style_Sheet> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Style_Sheet" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Style_Sheet> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Style_Attribute> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Style_Attribute" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Style_Attribute> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Link> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Link" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Link> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Base> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Base" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Base> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Name_Identification> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Name_Identification" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Name_Identification> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Legacy> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Legacy" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Legacy> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Block_Phrasal> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Block_Phrasal" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Block_Phrasal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Block_Presentational> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Block_Presentational" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Block_Presentational> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Block_Structural> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Block_Structural" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Block_Structural> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Inline_Phrasal> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Inline_Phrasal" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Inline_Phrasal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Inline_Presentational> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Inline_Presentational" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Inline_Presentational> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Inline_Structural> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Inline_Structural" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Inline_Structural> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Param> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Param" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Param> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_module_Legacy_Redeclarations> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_module_Legacy_Redeclarations" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Legacy_Redeclarations> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_normrefs> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_normrefs" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ReferenceList> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_inforefs> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_inforefs" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#ReferenceList> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_req_granularity> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_req_granularity" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#DesignGoal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_req_composibility> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_req_composibility" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#DesignGoal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_req_easeofuse> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_req_easeofuse" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#DesignGoal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_req_compatibility> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_req_compatibility" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#DesignGoal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-s_req_conformance> a cov:ClauseCoverage ;
+    cov:clauseNumber "s_req_conformance" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#DesignGoal> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_acks> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_acks" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The section names contributors. It states no construct of the language." .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Coverage-a_changes> a cov:ClauseCoverage ;
+    cov:clauseNumber "a_changes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#EditionDelta> .
+

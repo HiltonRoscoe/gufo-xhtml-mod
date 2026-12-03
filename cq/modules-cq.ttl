@@ -1,0 +1,83 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#modules-cq> a owl:Ontology ;
+    rdfs:label "XHTML modularization competency questions"@en ;
+    rdfs:comment "Positives are entailments. Negatives are an asserted disjointness and an inconsistency probe."@en .
+
+xhtmlmod:cq-defines-language a cq:Question ;
+    cq:id "defines-language" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK {
+          <https://hiltonroscoe.com/ns/gufo/xhtmlmod#recommendation>
+            markup:defines <https://hiltonroscoe.com/ns/gufo/xhtmlmod#modularizationLanguage> .
+        }
+        """ .
+
+xhtmlmod:cq-host-includes-structure a cq:Question ;
+    cq:id "host-includes-structure" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#>
+        ASK {
+          xhtmlmod:ExampleHostType xhtmlmod:includesModule xhtmlmod:StructureModule .
+        }
+        """ .
+
+xhtmlmod:cq-html-is-element a cq:Question ;
+    cq:id "html-is-element" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        ASK { xhtmlmod:Html rdfs:subClassOf xhtmlmod:Element . }
+        """ .
+
+xhtmlmod:cq-family-document a cq:Question ;
+    cq:id "family-document" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#>
+        ASK { xhtmlmod:sampleDocument a xhtmlmod:FamilyDocument . }
+        """ .
+
+xhtmlmod:cq-integration-includes-list a cq:Question ;
+    cq:id "integration-includes-list" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#>
+        ASK { xhtmlmod:ExampleIntegrationType xhtmlmod:includesModule xhtmlmod:ListModule . }
+        """ .
+
+xhtmlmod:cq-disjoint-host-integration a cq:Question ;
+    cq:id "disjoint-host-integration" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left xhtmlmod:HostLanguageDocumentType ;
+    cq:right xhtmlmod:IntegrationSetDocumentType .
+
+xhtmlmod:cq-host-not-integration a cq:Question ;
+    cq:id "host-not-integration" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        xhtmlmod:probeBoth a owl:NamedIndividual ,
+            xhtmlmod:HostLanguageDocumentType ,
+            xhtmlmod:IntegrationSetDocumentType .
+        """ .

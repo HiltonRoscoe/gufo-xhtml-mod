@@ -1,0 +1,139 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Reference rows for these constructs are in the spine comment and docs/clause-map.md.
+# Host-language and integration-set document types are disjoint because their
+# public identifiers cannot be the same string: one must begin with "XHTML"
+# and the other must contain "XHTML" and must not begin with it.
+# This module does not import XML. The well-formedness event is not an XML parse.
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#conformance> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> ;
+    rdfs:label "XHTML modularization conformance"@en .
+
+skos:definition a owl:AnnotationProperty .
+
+xhtmlmod:RequirementKeywordReading a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "requirement-keyword reading"@en ;
+    skos:definition "The reading of the uppercase requirement keywords in this recommendation. They are read as the cited RFC 2119 reads them."@en ;
+    cov:clauseNumber "s_conform" ;
+    rdfs:comment "RFC 2119 is a citation. It is not imported."@en .
+
+xhtmlmod:HostLanguageDocumentType a owl:Class , gufo:Type ;
+    rdfs:subClassOf xhtmlmod:DocumentType ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xhtmlmod:includesModule ;
+        owl:hasValue xhtmlmod:StructureModule
+    ] ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xhtmlmod:includesModule ;
+        owl:hasValue xhtmlmod:HypertextModule
+    ] ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xhtmlmod:includesModule ;
+        owl:hasValue xhtmlmod:TextModule
+    ] ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xhtmlmod:includesModule ;
+        owl:hasValue xhtmlmod:ListModule
+    ] ;
+    rdfs:label "host-language document type"@en ;
+    skos:definition "A document type whose public identifier begins with the characters XHTML, defined by an XML DTD or an XML Schema, and including at least the structure, text, hypertext, and list modules. Added elements and attributes are in a namespace of their own."@en ;
+    cov:clauseNumber "s_conform_document_type" ;
+    rdfs:comment "The four module inclusions are hasValue restrictions. The identifier prefix is stated here and is not a second string datatype."@en .
+
+xhtmlmod:IntegrationSetDocumentType a owl:Class , gufo:Type ;
+    rdfs:subClassOf xhtmlmod:DocumentType ;
+    owl:disjointWith xhtmlmod:HostLanguageDocumentType ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xhtmlmod:includesModule ;
+        owl:hasValue xhtmlmod:HypertextModule
+    ] ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xhtmlmod:includesModule ;
+        owl:hasValue xhtmlmod:TextModule
+    ] ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xhtmlmod:includesModule ;
+        owl:hasValue xhtmlmod:ListModule
+    ] ;
+    rdfs:label "integration-set document type"@en ;
+    skos:definition "A document type whose public identifier contains the characters XHTML and does not begin with them. It includes at least the hypertext, text, and list modules. It is not required to include the structure module."@en ;
+    cov:clauseNumber "s_integration_document_type" .
+
+xhtmlmod:FamilyDocument rdfs:subClassOf [
+    a owl:Restriction ;
+    owl:onProperty xhtmlmod:hasDocumentType ;
+    owl:someValuesFrom xhtmlmod:HostLanguageDocumentType
+] .
+
+xhtmlmod:PublicIdentifier a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "public identifier"@en ;
+    skos:definition "The unique identifier of a document type or a module. A host-language identifier begins with XHTML. An integration-set identifier contains XHTML and does not begin with it."@en ;
+    cov:clauseNumber "s_conform_naming_rules" ;
+    rdfs:comment "The character constraints contradict, so the two document-type classes are disjoint. The strings are not enumerated."@en .
+
+xhtmlmod:ModuleRevision a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "module revision"@en ;
+    skos:definition "A revision of a module. It replaces that module's formal public identifier and its system identifier."@en ;
+    cov:clauseNumber "s_conform_commitment" .
+
+xhtmlmod:ProsePrecedence a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "prose precedence"@en ;
+    skos:definition "The rule that a module's prose definition binds when it disagrees with a schema implementation of that module."@en ;
+    cov:clauseNumber "s_conform_module" .
+
+xhtmlmod:AdditionalElementNamespace a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "additional-element namespace"@en ;
+    skos:definition "The rule that an element or attribute added beyond the included XHTML modules belongs to a namespace of its own."@en ;
+    cov:clauseNumber "s_conform_document_type" , "s_integration_document_type" .
+
+xhtmlmod:XhtmlNamespaceBinding a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "XHTML namespace binding"@en ;
+    skos:definition "The rule that the xmlns attribute, when an XHTML module uses it, has the XHTML namespace name as its value."@en ;
+    cov:clauseNumber "s_structuremodule" .
+
+xhtmlmod:QualifiedAttributeMisuse a owl:Class , gufo:SituationType ;
+    rdfs:subClassOf markup:Violation ;
+    rdfs:label "qualified-attribute misuse"@en ;
+    skos:definition "A situation in which an attribute that is already in the XHTML namespace is written with an XHTML-namespace qualifier on an element that is also in that namespace."@en ;
+    cov:clauseNumber "s_commonatts" ;
+    rdfs:comment "The attribute collections in that section are editorial names. This situation is the normative error."@en .
+
+xhtmlmod:Validation a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "validation"@en ;
+    skos:definition "Checking a document against the schema its document type names. This recommendation does not define behavior for a document that fails that check."@en ;
+    cov:clauseNumber "s_intro_validation" .
+
+xhtmlmod:UserAgent a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Object ;
+    rdfs:label "user agent"@en ;
+    skos:definition "A program that reads an XHTML family document and presents it."@en ;
+    cov:clauseNumber "s_conform_user_agent" ;
+    rdfs:comment "No finer gUFO class applies. The program parses a document for XML well-formedness. One that claims to validate also checks the referenced schema. An unrecognized element does not stop the reading of its children. An unrecognized attribute is ignored. An entity reference with no processed declaration is shown as its source characters. A recognized character that cannot be rendered is shown so that the gap is visible. DOM Level 1 is cited and not imported."@en .
+
+xhtmlmod:WellFormednessEvaluation a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "well-formedness evaluation"@en ;
+    skos:definition "An event in which a user agent decides whether a document is XML-well-formed."@en ;
+    cov:clauseNumber "s_conform_user_agent" ;
+    rdfs:comment "The cited XML edition is the Fourth Edition. This event is not a subclass of that edition's parse."@en .

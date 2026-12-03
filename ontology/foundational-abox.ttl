@@ -1,0 +1,8 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#foundational-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> , <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-XHTML Modularization 1.1 (Second Edition) spine examples"@en ;
+    rdfs:comment "Spine examples stay empty. Family examples are in ontology/examples-abox.ttl."@en .

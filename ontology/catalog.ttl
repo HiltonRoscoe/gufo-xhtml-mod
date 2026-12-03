@@ -1,0 +1,962 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Individuals for abstract modules, implementations, authoring steps,
+# attribute datatypes, color names, link types, and media descriptors.
+# Grammars are not restated as OWL sequences. No character has its own class.
+# The attribute-datatype class is not closed. Link types and media descriptors
+# are not closed. The sixteen color names are closed.
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#catalog> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> ;
+    rdfs:label "XHTML modularization catalog"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#StructureModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.2.1. Structure Module"@en ;
+    xhtmlmod:declaresElementType xhtmlmod:Html, xhtmlmod:Head, xhtmlmod:Body, xhtmlmod:Title ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Structure>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Structure> ;
+    cov:clauseNumber "s_structuremodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#TextModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.2.2. Text Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Text>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Text> ;
+    cov:clauseNumber "s_textmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#HypertextModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.2.3. Hypertext Module"@en ;
+    xhtmlmod:declaresElementType xhtmlmod:Anchor ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Hypertext>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Hypertext> ;
+    cov:clauseNumber "s_hypertextmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#ListModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.2.4. List Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Lists>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Lists> ;
+    cov:clauseNumber "s_listmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#AppletModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.3. Applet Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Applet>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Applet> ;
+    cov:clauseNumber "s_appletmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#PresentationModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.4.1. Presentation Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Presentation>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Presentation> ;
+    cov:clauseNumber "s_presentationmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#EditModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.4.2. Edit Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Edit>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Edit> ;
+    cov:clauseNumber "s_editmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#BidiModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.4.3. Bi-directional Text Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Bi-directional_Text>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Bi-directional_Text> ;
+    cov:clauseNumber "s_bdomodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#BasicFormsModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.5.1. Basic Forms Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Basic_Forms>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Basic_Forms> ;
+    cov:clauseNumber "s_sformsmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#FormsModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.5.2. Forms Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Forms>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Forms> ;
+    cov:clauseNumber "s_extformsmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#BasicTablesModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.6.1. Basic Tables Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Basic_Tables>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Basic_Tables> ;
+    cov:clauseNumber "s_simpletablemodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#TablesModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.6.2. Tables Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Tables>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Tables> ;
+    cov:clauseNumber "s_tablemodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#ImageModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.7. Image Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Image>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Image> ;
+    cov:clauseNumber "s_imagemodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#ClientSideImageMapModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.8. Client-side Image Map Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Client-side_Image_Map>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Client-side_Image_Map> ;
+    cov:clauseNumber "s_imapmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#ServerSideImageMapModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.9. Server-side Image Map Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Server-side_Image_Map>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Server-side_Image_Map> ;
+    cov:clauseNumber "s_servermapmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#ObjectModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.10. Object Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Object>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Object> ;
+    cov:clauseNumber "s_objectmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#FramesModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.11. Frames Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Frames>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Frames> ;
+    cov:clauseNumber "s_framesmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#TargetModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.12. Target Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Target>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Target> ;
+    cov:clauseNumber "s_targetmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#IframeModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.13. Iframe Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Iframe>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Iframe> ;
+    cov:clauseNumber "s_iframemodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#IntrinsicEventsModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.14. Intrinsic Events Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Intrinsic_Events>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Intrinsic_Events> ;
+    cov:clauseNumber "s_intrinsiceventsmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#MetainformationModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.15. Metainformation Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Metainformation>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Metainformation> ;
+    cov:clauseNumber "s_metamodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#ScriptingModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.16. Scripting Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Scripting>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Scripting> ;
+    cov:clauseNumber "s_scriptmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#StyleSheetModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.17. Style Sheet Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Style_Sheet>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Style_Sheet> ;
+    cov:clauseNumber "s_stylemodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#StyleAttributeModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.18. Style Attribute Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Style_Attribute>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Style_Attribute> ;
+    cov:clauseNumber "s_styleattributemodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#LinkModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.19. Link Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Link>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Link> ;
+    cov:clauseNumber "s_linkmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#BaseModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.20. Base Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Base>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Base> ;
+    cov:clauseNumber "s_basemodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#NameIdentificationModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.21. Name Identification Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Name_Identification>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Name_Identification> ;
+    cov:clauseNumber "s_nameidentmodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#LegacyModule> a xhtmlmod:FamilyModule ;
+    rdfs:label "5.22. Legacy Module"@en ;
+    xhtmlmod:expressedBy <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Legacy>, <https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Legacy> ;
+    cov:clauseNumber "s_legacymodule" ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#SkiingModule> a xhtmlmod:AbstractModule ;
+    rdfs:label "4.4.1. XHTML Skiing Module"@en ;
+    cov:clauseNumber "sec_4.4.1." ;
+    rdfs:comment "Prose module. Token order inside a minimal content model is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_character_entities> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.1. Character Entities"@en ;
+    cov:clauseNumber "a_character_entities" ;
+    rdfs:comment "This individual is one character-entity document. There is not one class per character."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Notations> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.2.1. XHTML Notations"@en ;
+    cov:clauseNumber "a_smodule_XHTML_Notations" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Datatypes> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.2.2. XHTML Datatypes"@en ;
+    cov:clauseNumber "a_smodule_XHTML_Datatypes" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Common_Attribute_Definitions> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.2.3. XHTML Common Attribute Definitions"@en ;
+    cov:clauseNumber "a_smodule_XHTML_Common_Attribute_Definitions" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_XHTML_Character_Entities> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.2.4. XHTML Character Entities"@en ;
+    cov:clauseNumber "a_smodule_XHTML_Character_Entities" ;
+    rdfs:comment "This individual is one character-entity document. There is not one class per character."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Structure> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.1.1. Structure"@en ;
+    cov:clauseNumber "a_smodule_Structure" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Text> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.1.2. Text"@en ;
+    cov:clauseNumber "a_smodule_Text" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Hypertext> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.1.3. Hypertext"@en ;
+    cov:clauseNumber "a_smodule_Hypertext" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Lists> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.1.4. Lists"@en ;
+    cov:clauseNumber "a_smodule_Lists" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Applet> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.2. Applet"@en ;
+    cov:clauseNumber "a_smodule_Applet" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Presentation> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.3.1. Presentation"@en ;
+    cov:clauseNumber "a_smodule_Presentation" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Edit> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.3.2. Edit"@en ;
+    cov:clauseNumber "a_smodule_Edit" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Bi-directional_Text> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.3.3. Bi-directional Text"@en ;
+    cov:clauseNumber "a_smodule_Bi-directional_Text" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Basic_Forms> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.4.1. Basic Forms"@en ;
+    cov:clauseNumber "a_smodule_Basic_Forms" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Forms> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.4.2. Forms"@en ;
+    cov:clauseNumber "a_smodule_Forms" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Basic_Tables> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.5.1. Basic Tables"@en ;
+    cov:clauseNumber "a_smodule_Basic_Tables" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Tables> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.5.2. Tables"@en ;
+    cov:clauseNumber "a_smodule_Tables" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Image> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.6. Image"@en ;
+    cov:clauseNumber "a_smodule_Image" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Client-side_Image_Map> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.7. Client-side Image Map"@en ;
+    cov:clauseNumber "a_smodule_Client-side_Image_Map" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Server-side_Image_Map> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.8. Server-side Image Map"@en ;
+    cov:clauseNumber "a_smodule_Server-side_Image_Map" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Object> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.9. Object"@en ;
+    cov:clauseNumber "a_smodule_Object" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Frames> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.10. Frames"@en ;
+    cov:clauseNumber "a_smodule_Frames" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Target> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.11. Target"@en ;
+    cov:clauseNumber "a_smodule_Target" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Iframe> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.12. Iframe"@en ;
+    cov:clauseNumber "a_smodule_Iframe" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Intrinsic_Events> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.13. Intrinsic Events"@en ;
+    cov:clauseNumber "a_smodule_Intrinsic_Events" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Metainformation> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.14. Metainformation"@en ;
+    cov:clauseNumber "a_smodule_Metainformation" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Scripting> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.15. Scripting"@en ;
+    cov:clauseNumber "a_smodule_Scripting" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Style_Sheet> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.16. Style Sheet"@en ;
+    cov:clauseNumber "a_smodule_Style_Sheet" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Style_Attribute> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.17. Style Attribute"@en ;
+    cov:clauseNumber "a_smodule_Style_Attribute" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Link> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.18. Link"@en ;
+    cov:clauseNumber "a_smodule_Link" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Base> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.19. Base"@en ;
+    cov:clauseNumber "a_smodule_Base" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Name_Identification> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.20. Name Identification"@en ;
+    cov:clauseNumber "a_smodule_Name_Identification" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Legacy> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.21. Legacy"@en ;
+    cov:clauseNumber "a_smodule_Legacy" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Ruby> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.3.22. Ruby"@en ;
+    cov:clauseNumber "a_smodule_Ruby" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Block_Phrasal> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.1. Block Phrasal"@en ;
+    cov:clauseNumber "a_smodule_Block_Phrasal" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Block_Presentational> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.2. Block Presentational"@en ;
+    cov:clauseNumber "a_smodule_Block_Presentational" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Block_Structural> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.3. Block Structural"@en ;
+    cov:clauseNumber "a_smodule_Block_Structural" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Inline_Phrasal> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.4. Inline Phrasal"@en ;
+    cov:clauseNumber "a_smodule_Inline_Phrasal" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Inline_Presentational> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.5. Inline Presentational"@en ;
+    cov:clauseNumber "a_smodule_Inline_Presentational" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Inline_Structural> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.6. Inline Structural"@en ;
+    cov:clauseNumber "a_smodule_Inline_Structural" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Param> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.7. Param"@en ;
+    cov:clauseNumber "a_smodule_Param" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_smodule_Legacy_-_Miscellaneous> a xhtmlmod:SchemaModule ;
+    rdfs:label "C.4.8. Legacy - Miscellaneous"@en ;
+    cov:clauseNumber "a_smodule_Legacy_-_Miscellaneous" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Latin_1_Character_Entities> a xhtmlmod:DtdModule ;
+    rdfs:label "F.1.1. XHTML Latin 1 Character Entities"@en ;
+    cov:clauseNumber "a_module_XHTML_Latin_1_Character_Entities" ;
+    rdfs:comment "This individual is one character-entity document. There is not one class per character."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Special_Characters> a xhtmlmod:DtdModule ;
+    rdfs:label "F.1.2. XHTML Special Characters"@en ;
+    cov:clauseNumber "a_module_XHTML_Special_Characters" ;
+    rdfs:comment "This individual is one character-entity document. There is not one class per character."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters> a xhtmlmod:DtdModule ;
+    rdfs:label "F.1.3. XHTML Mathematical, Greek, and Symbolic Characters"@en ;
+    cov:clauseNumber "a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters" ;
+    rdfs:comment "This individual is one character-entity document. There is not one class per character."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Base_Architecture> a xhtmlmod:DtdModule ;
+    rdfs:label "F.2.1. XHTML Base Architecture"@en ;
+    cov:clauseNumber "a_module_XHTML_Base_Architecture" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Notations> a xhtmlmod:DtdModule ;
+    rdfs:label "F.2.2. XHTML Notations"@en ;
+    cov:clauseNumber "a_module_XHTML_Notations" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Datatypes> a xhtmlmod:DtdModule ;
+    rdfs:label "F.2.3. XHTML Datatypes"@en ;
+    cov:clauseNumber "a_module_XHTML_Datatypes" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Common_Attribute_Definitions> a xhtmlmod:DtdModule ;
+    rdfs:label "F.2.4. XHTML Common Attribute Definitions"@en ;
+    cov:clauseNumber "a_module_XHTML_Common_Attribute_Definitions" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Qualified_Names> a xhtmlmod:DtdModule ;
+    rdfs:label "F.2.5. XHTML Qualified Names"@en ;
+    cov:clauseNumber "a_module_XHTML_Qualified_Names" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_XHTML_Character_Entities> a xhtmlmod:DtdModule ;
+    rdfs:label "F.2.6. XHTML Character Entities"@en ;
+    cov:clauseNumber "a_module_XHTML_Character_Entities" ;
+    rdfs:comment "This individual is one character-entity document. There is not one class per character."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Structure> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.1.1. Structure"@en ;
+    cov:clauseNumber "a_module_Structure" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Text> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.1.2. Text"@en ;
+    cov:clauseNumber "a_module_Text" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Hypertext> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.1.3. Hypertext"@en ;
+    cov:clauseNumber "a_module_Hypertext" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Lists> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.1.4. Lists"@en ;
+    cov:clauseNumber "a_module_Lists" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Applet> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.2. Applet"@en ;
+    cov:clauseNumber "a_module_Applet" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Presentation> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.3.1. Presentation"@en ;
+    cov:clauseNumber "a_module_Presentation" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Edit> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.3.2. Edit"@en ;
+    cov:clauseNumber "a_module_Edit" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Bi-directional_Text> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.3.3. Bi-directional Text"@en ;
+    cov:clauseNumber "a_module_Bi-directional_Text" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Basic_Forms> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.4.1. Basic Forms"@en ;
+    cov:clauseNumber "a_module_Basic_Forms" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Forms> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.4.2. Forms"@en ;
+    cov:clauseNumber "a_module_Forms" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Basic_Tables> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.5.1. Basic Tables"@en ;
+    cov:clauseNumber "a_module_Basic_Tables" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Tables> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.5.2. Tables"@en ;
+    cov:clauseNumber "a_module_Tables" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Image> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.6. Image"@en ;
+    cov:clauseNumber "a_module_Image" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Client-side_Image_Map> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.7. Client-side Image Map"@en ;
+    cov:clauseNumber "a_module_Client-side_Image_Map" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Server-side_Image_Map> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.8. Server-side Image Map"@en ;
+    cov:clauseNumber "a_module_Server-side_Image_Map" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Object> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.9. Object"@en ;
+    cov:clauseNumber "a_module_Object" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Frames> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.10. Frames"@en ;
+    cov:clauseNumber "a_module_Frames" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Target> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.11. Target"@en ;
+    cov:clauseNumber "a_module_Target" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Iframe> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.12. Iframe"@en ;
+    cov:clauseNumber "a_module_Iframe" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Intrinsic_Events> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.13. Intrinsic Events"@en ;
+    cov:clauseNumber "a_module_Intrinsic_Events" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Metainformation> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.14. Metainformation"@en ;
+    cov:clauseNumber "a_module_Metainformation" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Scripting> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.15. Scripting"@en ;
+    cov:clauseNumber "a_module_Scripting" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Style_Sheet> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.16. Style Sheet"@en ;
+    cov:clauseNumber "a_module_Style_Sheet" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Style_Attribute> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.17. Style Attribute"@en ;
+    cov:clauseNumber "a_module_Style_Attribute" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Link> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.18. Link"@en ;
+    cov:clauseNumber "a_module_Link" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Base> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.19. Base"@en ;
+    cov:clauseNumber "a_module_Base" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Name_Identification> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.20. Name Identification"@en ;
+    cov:clauseNumber "a_module_Name_Identification" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Legacy> a xhtmlmod:DtdModule ;
+    rdfs:label "F.3.21. Legacy"@en ;
+    cov:clauseNumber "a_module_Legacy" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Block_Phrasal> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.1. Block Phrasal"@en ;
+    cov:clauseNumber "a_module_Block_Phrasal" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Block_Presentational> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.2. Block Presentational"@en ;
+    cov:clauseNumber "a_module_Block_Presentational" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Block_Structural> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.3. Block Structural"@en ;
+    cov:clauseNumber "a_module_Block_Structural" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Inline_Phrasal> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.4. Inline Phrasal"@en ;
+    cov:clauseNumber "a_module_Inline_Phrasal" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Inline_Presentational> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.5. Inline Presentational"@en ;
+    cov:clauseNumber "a_module_Inline_Presentational" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Inline_Structural> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.6. Inline Structural"@en ;
+    cov:clauseNumber "a_module_Inline_Structural" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Param> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.7. Param"@en ;
+    cov:clauseNumber "a_module_Param" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Impl_a_module_Legacy_Redeclarations> a xhtmlmod:DtdModule ;
+    rdfs:label "F.4.8. Legacy Redeclarations"@en ;
+    cov:clauseNumber "a_module_Legacy_Redeclarations" ;
+    rdfs:comment "This individual is the implementation document. Parameter-entity expansion and schema component trees are not restated as an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_schemarules_groups> a xhtmlmod:AuthoringStep ;
+    rdfs:label "A.1. Named Content Models"@en ;
+    cov:clauseNumber "s_schemarules_groups" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_A.2.1.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "A.2.1. Global and Local Element Declarations"@en ;
+    cov:clauseNumber "sec_A.2.1." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_A.2.2.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "A.2.2. Global and Local Attribute Declarations"@en ;
+    cov:clauseNumber "sec_A.2.2." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_a_import_extschemas> a xhtmlmod:AuthoringStep ;
+    rdfs:label "A.3. Importing External Namespace Schema Components"@en ;
+    cov:clauseNumber "a_import_extschemas" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_a_schema_datatype_namespace> a xhtmlmod:AuthoringStep ;
+    rdfs:label "A.4. Datatype Definitions and Namespaces"@en ;
+    cov:clauseNumber "a_schema_datatype_namespace" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_a_schema_redefinitions> a xhtmlmod:AuthoringStep ;
+    rdfs:label "A.5. Content Model Redefinitions"@en ;
+    cov:clauseNumber "a_schema_redefinitions" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dev_attrs> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.1. Defining additional attributes"@en ;
+    cov:clauseNumber "s_dev_attrs" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dev_elems> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.2. Defining additional elements"@en ;
+    cov:clauseNumber "s_dev_elems" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.3.1.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.3.1. Integrating a stand-alone module into XHTML"@en ;
+    cov:clauseNumber "sec_B.3.1." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.3.2.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.3.2. Mixing a new module throughout the modules in XHTML"@en ;
+    cov:clauseNumber "sec_B.3.2." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.1.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.4.1. Creating a simple Document Type"@en ;
+    cov:clauseNumber "sec_B.4.1." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.2.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.4.2. Creating a Language by extending XHTML"@en ;
+    cov:clauseNumber "sec_B.4.2." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.3.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.4.3. Creating a Language by removing and replacing XHTML modules"@en ;
+    cov:clauseNumber "sec_B.4.3." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_B.4.4.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "B.4.4. Creating a the new Document Type"@en ;
+    cov:clauseNumber "sec_B.4.4." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dtdrules_PEs> a xhtmlmod:AuthoringStep ;
+    rdfs:label "D.1. Parameter Entity Naming"@en ;
+    cov:clauseNumber "s_dtdrules_PEs" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_qnames> a xhtmlmod:AuthoringStep ;
+    rdfs:label "D.2.1. Qualified Names sub-module"@en ;
+    cov:clauseNumber "qnames" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_declaration> a xhtmlmod:AuthoringStep ;
+    rdfs:label "D.2.2. Declaration sub-module(s)"@en ;
+    cov:clauseNumber "declaration" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_stand_alone> a xhtmlmod:AuthoringStep ;
+    rdfs:label "D.2.3. Using the module as a stand-alone DTD"@en ;
+    cov:clauseNumber "stand_alone" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_D.2.4.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "D.2.4. Namespace Idiosyncrasies"@en ;
+    cov:clauseNumber "sec_D.2.4." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dtd_dev_attrs> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.1. Defining additional attributes"@en ;
+    cov:clauseNumber "s_dtd_dev_attrs" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_s_dtd_dev_elems> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.2. Defining additional elements"@en ;
+    cov:clauseNumber "s_dtd_dev_elems" ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.3.1.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.3.1. Integrating a stand-alone module into XHTML"@en ;
+    cov:clauseNumber "sec_E.3.1." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.3.2.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.3.2. Mixing a new module throughout the modules in XHTML"@en ;
+    cov:clauseNumber "sec_E.3.2." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.1.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.4.1. Creating a simple DTD"@en ;
+    cov:clauseNumber "sec_E.4.1." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.2.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.4.2. Creating a DTD by extending XHTML"@en ;
+    cov:clauseNumber "sec_E.4.2." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.3.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.4.3. Creating a DTD by removing and replacing XHTML modules"@en ;
+    cov:clauseNumber "sec_E.4.3." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.4.4.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.4.4. Creating a new DTD"@en ;
+    cov:clauseNumber "sec_E.4.4." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Step_sec_E.5.> a xhtmlmod:AuthoringStep ;
+    rdfs:label "E.5. Using the new DTD"@en ;
+    cov:clauseNumber "sec_E.5." ;
+    rdfs:comment "An authoring step. The driver it builds is a module implementation. Token order inside that driver is not an OWL sequence."@en .
+
+# Attribute datatypes. XML-sourced names keep the cited XML edition's lexical rules.
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtCDATA> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "CDATA"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtID> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "ID"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtIDREF> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "IDREF"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtIDREFS> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "IDREFS"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtNAME> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "NAME"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtNMTOKEN> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "NMTOKEN"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtNMTOKENS> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "NMTOKENS"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtPCDATA> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "PCDATA"@en ;
+    rdfs:comment "Lexical constraints are those of the cited XML 1.0 edition. This individual names the attribute datatype and is not an XML production."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtCharacter> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Character"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtCharset> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Charset"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtCharsets> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Charsets"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtColor> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Color"@en ;
+    rdfs:comment "A color name from the closed list, or a hexadecimal color. Hexadecimal forms are not enumerated."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtContentType> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "ContentType"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtContentTypes> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "ContentTypes"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtCoords> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Coords"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtDatetime> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Datetime"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtFPI> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "FPI"@en ;
+    rdfs:comment "The value is a formal public identifier string. Naming rules for a document type stay on the public-identifier class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtFrameTarget> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "FrameTarget"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtLanguageCode> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "LanguageCode"@en ;
+    rdfs:comment "Values are language tags of the cited BCP 47. This individual is not a second language-tag class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtLanguageCodes> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "LanguageCodes"@en ;
+    rdfs:comment "A list of language tags of the cited BCP 47. This individual is not a second language-tag class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtLength> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Length"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtLinkTypes> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "LinkTypes"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtMediaDesc> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "MediaDesc"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtMultiLength> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "MultiLength"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtMultiLengths> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "MultiLengths"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtNumber> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Number"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtPixels> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Pixels"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtQName> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "QName"@en ;
+    rdfs:comment "The value is a qualified name as defined by the cited Namespaces edition. This individual is not an expanded-name class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtQNames> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "QNames"@en ;
+    rdfs:comment "A list of qualified names from the cited Namespaces edition. This individual is not an expanded-name class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtScript> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Script"@en ;
+    rdfs:comment "Script data is handed to a script engine. It is not markup of this language."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtShape> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Shape"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtText> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "Text"@en ;
+    rdfs:comment "An XHTML attribute datatype. The value space is not a class of a cited owner."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtURI> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "URI"@en ;
+    rdfs:comment "The value space is the anyURI value space of the cited Schema datatypes edition. This individual is not a second URI class and not a second anyURI class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtURIs> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "URIs"@en ;
+    rdfs:comment "A list of URI datatype values. This individual is not a second URI class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtURIREF> a xhtmlmod:AttributeDatatype ;
+    rdfs:label "URIREF"@en ;
+    rdfs:comment "A URI reference in the cited Schema datatypes edition. This individual is not a second URI class."@en .
+
+xhtmlmod:ColorName owl:equivalentClass [
+    a owl:Class ;
+    owl:oneOf ( xhtmlmod:ColorBlack xhtmlmod:ColorSilver xhtmlmod:ColorGray xhtmlmod:ColorWhite xhtmlmod:ColorMaroon xhtmlmod:ColorRed xhtmlmod:ColorPurple xhtmlmod:ColorFuchsia xhtmlmod:ColorGreen xhtmlmod:ColorLime xhtmlmod:ColorOlive xhtmlmod:ColorYellow xhtmlmod:ColorNavy xhtmlmod:ColorBlue xhtmlmod:ColorTeal xhtmlmod:ColorAqua )
+] .
+
+xhtmlmod:ColorBlack a xhtmlmod:ColorName ; rdfs:label "Black"@en .
+xhtmlmod:ColorSilver a xhtmlmod:ColorName ; rdfs:label "Silver"@en .
+xhtmlmod:ColorGray a xhtmlmod:ColorName ; rdfs:label "Gray"@en .
+xhtmlmod:ColorWhite a xhtmlmod:ColorName ; rdfs:label "White"@en .
+xhtmlmod:ColorMaroon a xhtmlmod:ColorName ; rdfs:label "Maroon"@en .
+xhtmlmod:ColorRed a xhtmlmod:ColorName ; rdfs:label "Red"@en .
+xhtmlmod:ColorPurple a xhtmlmod:ColorName ; rdfs:label "Purple"@en .
+xhtmlmod:ColorFuchsia a xhtmlmod:ColorName ; rdfs:label "Fuchsia"@en .
+xhtmlmod:ColorGreen a xhtmlmod:ColorName ; rdfs:label "Green"@en .
+xhtmlmod:ColorLime a xhtmlmod:ColorName ; rdfs:label "Lime"@en .
+xhtmlmod:ColorOlive a xhtmlmod:ColorName ; rdfs:label "Olive"@en .
+xhtmlmod:ColorYellow a xhtmlmod:ColorName ; rdfs:label "Yellow"@en .
+xhtmlmod:ColorNavy a xhtmlmod:ColorName ; rdfs:label "Navy"@en .
+xhtmlmod:ColorBlue a xhtmlmod:ColorName ; rdfs:label "Blue"@en .
+xhtmlmod:ColorTeal a xhtmlmod:ColorName ; rdfs:label "Teal"@en .
+xhtmlmod:ColorAqua a xhtmlmod:ColorName ; rdfs:label "Aqua"@en .
+
+[ a owl:AllDifferent ; owl:members ( xhtmlmod:ColorBlack xhtmlmod:ColorSilver xhtmlmod:ColorGray xhtmlmod:ColorWhite xhtmlmod:ColorMaroon xhtmlmod:ColorRed xhtmlmod:ColorPurple xhtmlmod:ColorFuchsia xhtmlmod:ColorGreen xhtmlmod:ColorLime xhtmlmod:ColorOlive xhtmlmod:ColorYellow xhtmlmod:ColorNavy xhtmlmod:ColorBlue xhtmlmod:ColorTeal xhtmlmod:ColorAqua ) ] .
+
+# Recognized link-type tokens. Authors may add further tokens, so the set is not closed.
+# Previous is another spelling of Prev, and ToC is another spelling of Contents.
+
+xhtmlmod:LinkAlternate a xhtmlmod:LinkType ; rdfs:label "Alternate"@en .
+xhtmlmod:LinkStylesheet a xhtmlmod:LinkType ; rdfs:label "Stylesheet"@en .
+xhtmlmod:LinkStart a xhtmlmod:LinkType ; rdfs:label "Start"@en .
+xhtmlmod:LinkNext a xhtmlmod:LinkType ; rdfs:label "Next"@en .
+xhtmlmod:LinkPrev a xhtmlmod:LinkType ; rdfs:label "Prev"@en .
+xhtmlmod:LinkContents a xhtmlmod:LinkType ; rdfs:label "Contents"@en .
+xhtmlmod:LinkIndex a xhtmlmod:LinkType ; rdfs:label "Index"@en .
+xhtmlmod:LinkGlossary a xhtmlmod:LinkType ; rdfs:label "Glossary"@en .
+xhtmlmod:LinkCopyright a xhtmlmod:LinkType ; rdfs:label "Copyright"@en .
+xhtmlmod:LinkChapter a xhtmlmod:LinkType ; rdfs:label "Chapter"@en .
+xhtmlmod:LinkSection a xhtmlmod:LinkType ; rdfs:label "Section"@en .
+xhtmlmod:LinkSubsection a xhtmlmod:LinkType ; rdfs:label "Subsection"@en .
+xhtmlmod:LinkAppendix a xhtmlmod:LinkType ; rdfs:label "Appendix"@en .
+xhtmlmod:LinkHelp a xhtmlmod:LinkType ; rdfs:label "Help"@en .
+xhtmlmod:LinkBookmark a xhtmlmod:LinkType ; rdfs:label "Bookmark"@en .
+
+# Recognized media descriptors. Later editions may add tokens, so the set is not closed.
+
+xhtmlmod:Media_screen a xhtmlmod:MediaDescriptor ; rdfs:label "screen"@en .
+xhtmlmod:Media_tty a xhtmlmod:MediaDescriptor ; rdfs:label "tty"@en .
+xhtmlmod:Media_tv a xhtmlmod:MediaDescriptor ; rdfs:label "tv"@en .
+xhtmlmod:Media_projection a xhtmlmod:MediaDescriptor ; rdfs:label "projection"@en .
+xhtmlmod:Media_handheld a xhtmlmod:MediaDescriptor ; rdfs:label "handheld"@en .
+xhtmlmod:Media_print a xhtmlmod:MediaDescriptor ; rdfs:label "print"@en .
+xhtmlmod:Media_braille a xhtmlmod:MediaDescriptor ; rdfs:label "braille"@en .
+xhtmlmod:Media_aural a xhtmlmod:MediaDescriptor ; rdfs:label "aural"@en .
+xhtmlmod:Media_all a xhtmlmod:MediaDescriptor ; rdfs:label "all"@en .
+

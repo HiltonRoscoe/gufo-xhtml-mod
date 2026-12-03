@@ -1,0 +1,25 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix xml1: <https://hiltonroscoe.com/ns/gufo/xml#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# XML 1.0 (Fourth Edition), 16 August 2006, is T2.
+# https://hiltonroscoe.com/ns/gufo/xml# models the Fifth Edition, 26 November 2008.
+# Not an import. Not a subclass. The rows below name the same idea and stop.
+# False as an owner axiom here: every XML document has exactly one XML document
+# type, and an XML element is not required to sit in the XHTML module set.
+# A family document is valid against a host-language schema, which may be an
+# XML Schema rather than that document type.
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#alignment> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> ;
+    rdfs:label "XHTML modularization alignment"@en ;
+    rdfs:comment "Alignment only. This module does not import https://hiltonroscoe.com/ns/gufo/xml#."@en .
+
+xhtmlmod:Element markup:alignsWith xml1:Element .
+xhtmlmod:Attribute markup:alignsWith xml1:Attribute .
+xhtmlmod:Document markup:alignsWith xml1:Document .
+xhtmlmod:ContentModel markup:alignsWith xml1:ContentModel .
+xhtmlmod:DocumentType markup:alignsWith xml1:DocumentType .
+xhtmlmod:WellFormednessEvaluation markup:alignsWith xml1:Parse .
