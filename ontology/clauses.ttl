@@ -1,0 +1,1434 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#clauses> a owl:Ontology ;
+    dc:title "gUFO-XHTML Modularization 1.1 (Second Edition) clause manifest"@en ;
+    rdfs:comment "Leaf sections of the pinned recommendation. Parents are omitted. The opening of section 3 is a leaf because its own text carries requirement keywords. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-draft-type> a cov:Clause ;
+    cov:clauseNumber "draft-type" ;
+    cov:clauseTitle "W3C Recommendation 29 July 2010"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "draft-type"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-abstract> a cov:Clause ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "Abstract"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "abstract"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-status> a cov:Clause ;
+    cov:clauseNumber "status" ;
+    cov:clauseTitle "Status of This Document"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "status"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-toc> a cov:Clause ;
+    cov:clauseNumber "toc" ;
+    cov:clauseTitle "Quick Table of Contents"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "toc"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-contents> a cov:Clause ;
+    cov:clauseNumber "contents" ;
+    cov:clauseTitle "Full Table of Contents"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "contents"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intro_whatisxhtml> a cov:Clause ;
+    cov:clauseNumber "s_intro_whatisxhtml" ;
+    cov:clauseTitle "1.1. What is XHTML?"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intro_whatisxhtml"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intro_whatismod> a cov:Clause ;
+    cov:clauseNumber "s_intro_whatismod" ;
+    cov:clauseTitle "1.2. What is XHTML Modularization?"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intro_whatismod"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intro_abstract> a cov:Clause ;
+    cov:clauseNumber "s_intro_abstract" ;
+    cov:clauseTitle "1.3.1. Abstract modules"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intro_abstract"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intro_module_implementation> a cov:Clause ;
+    cov:clauseNumber "s_intro_module_implementation" ;
+    cov:clauseTitle "1.3.2. Module implementations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intro_module_implementation"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intro_hybrid> a cov:Clause ;
+    cov:clauseNumber "s_intro_hybrid" ;
+    cov:clauseTitle "1.3.3. Hybrid document types"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intro_hybrid"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intro_validation> a cov:Clause ;
+    cov:clauseNumber "s_intro_validation" ;
+    cov:clauseTitle "1.3.4. Validation"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intro_validation"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intro_formatting> a cov:Clause ;
+    cov:clauseNumber "s_intro_formatting" ;
+    cov:clauseTitle "1.3.5. Formatting Model"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intro_formatting"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_terms> a cov:Clause ;
+    cov:clauseNumber "a_terms" ;
+    cov:clauseTitle "2. Terms and Definitions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "a_terms"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_conform> a cov:Clause ;
+    cov:clauseNumber "s_conform" ;
+    cov:clauseTitle "3. Conformance Definition"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_conform"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_conform_document_type> a cov:Clause ;
+    cov:clauseNumber "s_conform_document_type" ;
+    cov:clauseTitle "3.1. XHTML Host Language Document Type Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_conform_document_type"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_integration_document_type> a cov:Clause ;
+    cov:clauseNumber "s_integration_document_type" ;
+    cov:clauseTitle "3.2. XHTML Integration Set Document Type Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_integration_document_type"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_conform_module> a cov:Clause ;
+    cov:clauseNumber "s_conform_module" ;
+    cov:clauseTitle "3.3. XHTML Family Module Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_conform_module"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_conform_document> a cov:Clause ;
+    cov:clauseNumber "s_conform_document" ;
+    cov:clauseTitle "3.4. XHTML Family Document Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_conform_document"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_conform_user_agent> a cov:Clause ;
+    cov:clauseNumber "s_conform_user_agent" ;
+    cov:clauseTitle "3.5. XHTML Family User Agent Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_conform_user_agent"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_conform_naming_rules> a cov:Clause ;
+    cov:clauseNumber "s_conform_naming_rules" ;
+    cov:clauseTitle "3.6. Naming Rules"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_conform_naming_rules"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_conform_commitment> a cov:Clause ;
+    cov:clauseNumber "s_conform_commitment" ;
+    cov:clauseTitle "3.7. XHTML Module Evolution"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" ;
+    cov:isLeaf true ;
+    rdfs:label "s_conform_commitment"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_4.1.> a cov:Clause ;
+    cov:clauseNumber "sec_4.1." ;
+    cov:clauseTitle "4.1. Syntactic Conventions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_4.1."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_common_types> a cov:Clause ;
+    cov:clauseNumber "s_common_types" ;
+    cov:clauseTitle "4.2. Content Types"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_common_types"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_common_attrtypes> a cov:Clause ;
+    cov:clauseNumber "s_common_attrtypes" ;
+    cov:clauseTitle "4.3. Attribute Types"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_common_attrtypes"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_4.4.1.> a cov:Clause ;
+    cov:clauseNumber "sec_4.4.1." ;
+    cov:clauseTitle "4.4.1. XHTML Skiing Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_4.4.1."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_commonatts> a cov:Clause ;
+    cov:clauseNumber "s_commonatts" ;
+    cov:clauseTitle "5.1. Attribute Collections"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_commonatts"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_structuremodule> a cov:Clause ;
+    cov:clauseNumber "s_structuremodule" ;
+    cov:clauseTitle "5.2.1. Structure Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_structuremodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_textmodule> a cov:Clause ;
+    cov:clauseNumber "s_textmodule" ;
+    cov:clauseTitle "5.2.2. Text Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_textmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_hypertextmodule> a cov:Clause ;
+    cov:clauseNumber "s_hypertextmodule" ;
+    cov:clauseTitle "5.2.3. Hypertext Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_hypertextmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_listmodule> a cov:Clause ;
+    cov:clauseNumber "s_listmodule" ;
+    cov:clauseTitle "5.2.4. List Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_listmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_appletmodule> a cov:Clause ;
+    cov:clauseNumber "s_appletmodule" ;
+    cov:clauseTitle "5.3. Applet Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_appletmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_presentationmodule> a cov:Clause ;
+    cov:clauseNumber "s_presentationmodule" ;
+    cov:clauseTitle "5.4.1. Presentation Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_presentationmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_editmodule> a cov:Clause ;
+    cov:clauseNumber "s_editmodule" ;
+    cov:clauseTitle "5.4.2. Edit Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_editmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_bdomodule> a cov:Clause ;
+    cov:clauseNumber "s_bdomodule" ;
+    cov:clauseTitle "5.4.3. Bi-directional Text Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_bdomodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_sformsmodule> a cov:Clause ;
+    cov:clauseNumber "s_sformsmodule" ;
+    cov:clauseTitle "5.5.1. Basic Forms Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_sformsmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_extformsmodule> a cov:Clause ;
+    cov:clauseNumber "s_extformsmodule" ;
+    cov:clauseTitle "5.5.2. Forms Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_extformsmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_simpletablemodule> a cov:Clause ;
+    cov:clauseNumber "s_simpletablemodule" ;
+    cov:clauseTitle "5.6.1. Basic Tables Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_simpletablemodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_tablemodule> a cov:Clause ;
+    cov:clauseNumber "s_tablemodule" ;
+    cov:clauseTitle "5.6.2. Tables Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_tablemodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_imagemodule> a cov:Clause ;
+    cov:clauseNumber "s_imagemodule" ;
+    cov:clauseTitle "5.7. Image Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_imagemodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_imapmodule> a cov:Clause ;
+    cov:clauseNumber "s_imapmodule" ;
+    cov:clauseTitle "5.8. Client-side Image Map Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_imapmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_servermapmodule> a cov:Clause ;
+    cov:clauseNumber "s_servermapmodule" ;
+    cov:clauseTitle "5.9. Server-side Image Map Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_servermapmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_objectmodule> a cov:Clause ;
+    cov:clauseNumber "s_objectmodule" ;
+    cov:clauseTitle "5.10. Object Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_objectmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_framesmodule> a cov:Clause ;
+    cov:clauseNumber "s_framesmodule" ;
+    cov:clauseTitle "5.11. Frames Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_framesmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_targetmodule> a cov:Clause ;
+    cov:clauseNumber "s_targetmodule" ;
+    cov:clauseTitle "5.12. Target Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_targetmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_iframemodule> a cov:Clause ;
+    cov:clauseNumber "s_iframemodule" ;
+    cov:clauseTitle "5.13. Iframe Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_iframemodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_intrinsiceventsmodule> a cov:Clause ;
+    cov:clauseNumber "s_intrinsiceventsmodule" ;
+    cov:clauseTitle "5.14. Intrinsic Events Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_intrinsiceventsmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_metamodule> a cov:Clause ;
+    cov:clauseNumber "s_metamodule" ;
+    cov:clauseTitle "5.15. Metainformation Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_metamodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_scriptmodule> a cov:Clause ;
+    cov:clauseNumber "s_scriptmodule" ;
+    cov:clauseTitle "5.16. Scripting Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_scriptmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_stylemodule> a cov:Clause ;
+    cov:clauseNumber "s_stylemodule" ;
+    cov:clauseTitle "5.17. Style Sheet Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_stylemodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_styleattributemodule> a cov:Clause ;
+    cov:clauseNumber "s_styleattributemodule" ;
+    cov:clauseTitle "5.18. Style Attribute Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_styleattributemodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_linkmodule> a cov:Clause ;
+    cov:clauseNumber "s_linkmodule" ;
+    cov:clauseTitle "5.19. Link Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_linkmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_basemodule> a cov:Clause ;
+    cov:clauseNumber "s_basemodule" ;
+    cov:clauseTitle "5.20. Base Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_basemodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_nameidentmodule> a cov:Clause ;
+    cov:clauseNumber "s_nameidentmodule" ;
+    cov:clauseTitle "5.21. Name Identification Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_nameidentmodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_legacymodule> a cov:Clause ;
+    cov:clauseNumber "s_legacymodule" ;
+    cov:clauseTitle "5.22. Legacy Module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P3" ;
+    cov:isLeaf true ;
+    rdfs:label "s_legacymodule"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_schemarules_groups> a cov:Clause ;
+    cov:clauseNumber "s_schemarules_groups" ;
+    cov:clauseTitle "A.1. Named Content Models"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "s_schemarules_groups"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_A.2.1.> a cov:Clause ;
+    cov:clauseNumber "sec_A.2.1." ;
+    cov:clauseTitle "A.2.1. Global and Local Element Declarations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_A.2.1."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_A.2.2.> a cov:Clause ;
+    cov:clauseNumber "sec_A.2.2." ;
+    cov:clauseTitle "A.2.2. Global and Local Attribute Declarations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_A.2.2."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_import_extschemas> a cov:Clause ;
+    cov:clauseNumber "a_import_extschemas" ;
+    cov:clauseTitle "A.3. Importing External Namespace Schema Components"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_import_extschemas"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_schema_datatype_namespace> a cov:Clause ;
+    cov:clauseNumber "a_schema_datatype_namespace" ;
+    cov:clauseTitle "A.4. Datatype Definitions and Namespaces"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_schema_datatype_namespace"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_schema_redefinitions> a cov:Clause ;
+    cov:clauseNumber "a_schema_redefinitions" ;
+    cov:clauseTitle "A.5. Content Model Redefinitions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_schema_redefinitions"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_dev_attrs> a cov:Clause ;
+    cov:clauseNumber "s_dev_attrs" ;
+    cov:clauseTitle "B.1. Defining additional attributes"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "s_dev_attrs"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_dev_elems> a cov:Clause ;
+    cov:clauseNumber "s_dev_elems" ;
+    cov:clauseTitle "B.2. Defining additional elements"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "s_dev_elems"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_B.3.1.> a cov:Clause ;
+    cov:clauseNumber "sec_B.3.1." ;
+    cov:clauseTitle "B.3.1. Integrating a stand-alone module into XHTML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_B.3.1."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_B.3.2.> a cov:Clause ;
+    cov:clauseNumber "sec_B.3.2." ;
+    cov:clauseTitle "B.3.2. Mixing a new module throughout the modules in XHTML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_B.3.2."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_B.4.1.> a cov:Clause ;
+    cov:clauseNumber "sec_B.4.1." ;
+    cov:clauseTitle "B.4.1. Creating a simple Document Type"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_B.4.1."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_B.4.2.> a cov:Clause ;
+    cov:clauseNumber "sec_B.4.2." ;
+    cov:clauseTitle "B.4.2. Creating a Language by extending XHTML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_B.4.2."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_B.4.3.> a cov:Clause ;
+    cov:clauseNumber "sec_B.4.3." ;
+    cov:clauseTitle "B.4.3. Creating a Language by removing and replacing XHTML modules"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_B.4.3."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_B.4.4.> a cov:Clause ;
+    cov:clauseNumber "sec_B.4.4." ;
+    cov:clauseTitle "B.4.4. Creating a the new Document Type"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_B.4.4."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_character_entities> a cov:Clause ;
+    cov:clauseNumber "a_character_entities" ;
+    cov:clauseTitle "C.1. Character Entities"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_character_entities"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_XHTML_Notations> a cov:Clause ;
+    cov:clauseNumber "a_smodule_XHTML_Notations" ;
+    cov:clauseTitle "C.2.1. XHTML Notations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_XHTML_Notations"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_XHTML_Datatypes> a cov:Clause ;
+    cov:clauseNumber "a_smodule_XHTML_Datatypes" ;
+    cov:clauseTitle "C.2.2. XHTML Datatypes"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_XHTML_Datatypes"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_XHTML_Common_Attribute_Definitions> a cov:Clause ;
+    cov:clauseNumber "a_smodule_XHTML_Common_Attribute_Definitions" ;
+    cov:clauseTitle "C.2.3. XHTML Common Attribute Definitions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_XHTML_Common_Attribute_Definitions"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_XHTML_Character_Entities> a cov:Clause ;
+    cov:clauseNumber "a_smodule_XHTML_Character_Entities" ;
+    cov:clauseTitle "C.2.4. XHTML Character Entities"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_XHTML_Character_Entities"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Structure> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Structure" ;
+    cov:clauseTitle "C.3.1.1. Structure"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Structure"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Text> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Text" ;
+    cov:clauseTitle "C.3.1.2. Text"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Text"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Hypertext> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Hypertext" ;
+    cov:clauseTitle "C.3.1.3. Hypertext"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Hypertext"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Lists> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Lists" ;
+    cov:clauseTitle "C.3.1.4. Lists"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Lists"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Applet> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Applet" ;
+    cov:clauseTitle "C.3.2. Applet"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Applet"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Presentation> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Presentation" ;
+    cov:clauseTitle "C.3.3.1. Presentation"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Presentation"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Edit> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Edit" ;
+    cov:clauseTitle "C.3.3.2. Edit"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Edit"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Bi-directional_Text> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Bi-directional_Text" ;
+    cov:clauseTitle "C.3.3.3. Bi-directional Text"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Bi-directional_Text"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Basic_Forms> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Basic_Forms" ;
+    cov:clauseTitle "C.3.4.1. Basic Forms"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Basic_Forms"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Forms> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Forms" ;
+    cov:clauseTitle "C.3.4.2. Forms"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Forms"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Basic_Tables> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Basic_Tables" ;
+    cov:clauseTitle "C.3.5.1. Basic Tables"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Basic_Tables"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Tables> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Tables" ;
+    cov:clauseTitle "C.3.5.2. Tables"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Tables"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Image> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Image" ;
+    cov:clauseTitle "C.3.6. Image"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Image"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Client-side_Image_Map> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Client-side_Image_Map" ;
+    cov:clauseTitle "C.3.7. Client-side Image Map"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Client-side_Image_Map"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Server-side_Image_Map> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Server-side_Image_Map" ;
+    cov:clauseTitle "C.3.8. Server-side Image Map"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Server-side_Image_Map"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Object> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Object" ;
+    cov:clauseTitle "C.3.9. Object"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Object"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Frames> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Frames" ;
+    cov:clauseTitle "C.3.10. Frames"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Frames"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Target> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Target" ;
+    cov:clauseTitle "C.3.11. Target"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Target"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Iframe> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Iframe" ;
+    cov:clauseTitle "C.3.12. Iframe"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Iframe"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Intrinsic_Events> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Intrinsic_Events" ;
+    cov:clauseTitle "C.3.13. Intrinsic Events"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Intrinsic_Events"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Metainformation> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Metainformation" ;
+    cov:clauseTitle "C.3.14. Metainformation"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Metainformation"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Scripting> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Scripting" ;
+    cov:clauseTitle "C.3.15. Scripting"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Scripting"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Style_Sheet> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Style_Sheet" ;
+    cov:clauseTitle "C.3.16. Style Sheet"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Style_Sheet"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Style_Attribute> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Style_Attribute" ;
+    cov:clauseTitle "C.3.17. Style Attribute"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Style_Attribute"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Link> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Link" ;
+    cov:clauseTitle "C.3.18. Link"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Link"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Base> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Base" ;
+    cov:clauseTitle "C.3.19. Base"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Base"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Name_Identification> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Name_Identification" ;
+    cov:clauseTitle "C.3.20. Name Identification"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Name_Identification"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Legacy> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Legacy" ;
+    cov:clauseTitle "C.3.21. Legacy"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Legacy"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Ruby> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Ruby" ;
+    cov:clauseTitle "C.3.22. Ruby"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Ruby"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Block_Phrasal> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Block_Phrasal" ;
+    cov:clauseTitle "C.4.1. Block Phrasal"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Block_Phrasal"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Block_Presentational> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Block_Presentational" ;
+    cov:clauseTitle "C.4.2. Block Presentational"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Block_Presentational"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Block_Structural> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Block_Structural" ;
+    cov:clauseTitle "C.4.3. Block Structural"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Block_Structural"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Inline_Phrasal> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Inline_Phrasal" ;
+    cov:clauseTitle "C.4.4. Inline Phrasal"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Inline_Phrasal"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Inline_Presentational> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Inline_Presentational" ;
+    cov:clauseTitle "C.4.5. Inline Presentational"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Inline_Presentational"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Inline_Structural> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Inline_Structural" ;
+    cov:clauseTitle "C.4.6. Inline Structural"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Inline_Structural"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Param> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Param" ;
+    cov:clauseTitle "C.4.7. Param"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Param"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_smodule_Legacy_-_Miscellaneous> a cov:Clause ;
+    cov:clauseNumber "a_smodule_Legacy_-_Miscellaneous" ;
+    cov:clauseTitle "C.4.8. Legacy - Miscellaneous"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_smodule_Legacy_-_Miscellaneous"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_dtdrules_PEs> a cov:Clause ;
+    cov:clauseNumber "s_dtdrules_PEs" ;
+    cov:clauseTitle "D.1. Parameter Entity Naming"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "s_dtdrules_PEs"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-qnames> a cov:Clause ;
+    cov:clauseNumber "qnames" ;
+    cov:clauseTitle "D.2.1. Qualified Names sub-module"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "qnames"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-declaration> a cov:Clause ;
+    cov:clauseNumber "declaration" ;
+    cov:clauseTitle "D.2.2. Declaration sub-module(s)"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "declaration"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-stand_alone> a cov:Clause ;
+    cov:clauseNumber "stand_alone" ;
+    cov:clauseTitle "D.2.3. Using the module as a stand-alone DTD"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "stand_alone"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_D.2.4.> a cov:Clause ;
+    cov:clauseNumber "sec_D.2.4." ;
+    cov:clauseTitle "D.2.4. Namespace Idiosyncrasies"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_D.2.4."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_dtd_dev_attrs> a cov:Clause ;
+    cov:clauseNumber "s_dtd_dev_attrs" ;
+    cov:clauseTitle "E.1. Defining additional attributes"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "s_dtd_dev_attrs"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_dtd_dev_elems> a cov:Clause ;
+    cov:clauseNumber "s_dtd_dev_elems" ;
+    cov:clauseTitle "E.2. Defining additional elements"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "s_dtd_dev_elems"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_E.3.1.> a cov:Clause ;
+    cov:clauseNumber "sec_E.3.1." ;
+    cov:clauseTitle "E.3.1. Integrating a stand-alone module into XHTML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_E.3.1."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_E.3.2.> a cov:Clause ;
+    cov:clauseNumber "sec_E.3.2." ;
+    cov:clauseTitle "E.3.2. Mixing a new module throughout the modules in XHTML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_E.3.2."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_E.4.1.> a cov:Clause ;
+    cov:clauseNumber "sec_E.4.1." ;
+    cov:clauseTitle "E.4.1. Creating a simple DTD"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_E.4.1."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_E.4.2.> a cov:Clause ;
+    cov:clauseNumber "sec_E.4.2." ;
+    cov:clauseTitle "E.4.2. Creating a DTD by extending XHTML"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_E.4.2."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_E.4.3.> a cov:Clause ;
+    cov:clauseNumber "sec_E.4.3." ;
+    cov:clauseTitle "E.4.3. Creating a DTD by removing and replacing XHTML modules"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_E.4.3."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_E.4.4.> a cov:Clause ;
+    cov:clauseNumber "sec_E.4.4." ;
+    cov:clauseTitle "E.4.4. Creating a new DTD"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_E.4.4."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-sec_E.5.> a cov:Clause ;
+    cov:clauseNumber "sec_E.5." ;
+    cov:clauseTitle "E.5. Using the new DTD"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "sec_E.5."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Latin_1_Character_Entities> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Latin_1_Character_Entities" ;
+    cov:clauseTitle "F.1.1. XHTML Latin 1 Character Entities"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Latin_1_Character_Entities"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Special_Characters> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Special_Characters" ;
+    cov:clauseTitle "F.1.2. XHTML Special Characters"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Special_Characters"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters" ;
+    cov:clauseTitle "F.1.3. XHTML Mathematical, Greek, and Symbolic Characters"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Mathematical__Greek__and_Symbolic_Characters"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Base_Architecture> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Base_Architecture" ;
+    cov:clauseTitle "F.2.1. XHTML Base Architecture"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Base_Architecture"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Notations> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Notations" ;
+    cov:clauseTitle "F.2.2. XHTML Notations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Notations"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Datatypes> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Datatypes" ;
+    cov:clauseTitle "F.2.3. XHTML Datatypes"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Datatypes"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Common_Attribute_Definitions> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Common_Attribute_Definitions" ;
+    cov:clauseTitle "F.2.4. XHTML Common Attribute Definitions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Common_Attribute_Definitions"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Qualified_Names> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Qualified_Names" ;
+    cov:clauseTitle "F.2.5. XHTML Qualified Names"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Qualified_Names"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_XHTML_Character_Entities> a cov:Clause ;
+    cov:clauseNumber "a_module_XHTML_Character_Entities" ;
+    cov:clauseTitle "F.2.6. XHTML Character Entities"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_XHTML_Character_Entities"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Structure> a cov:Clause ;
+    cov:clauseNumber "a_module_Structure" ;
+    cov:clauseTitle "F.3.1.1. Structure"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Structure"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Text> a cov:Clause ;
+    cov:clauseNumber "a_module_Text" ;
+    cov:clauseTitle "F.3.1.2. Text"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Text"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Hypertext> a cov:Clause ;
+    cov:clauseNumber "a_module_Hypertext" ;
+    cov:clauseTitle "F.3.1.3. Hypertext"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Hypertext"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Lists> a cov:Clause ;
+    cov:clauseNumber "a_module_Lists" ;
+    cov:clauseTitle "F.3.1.4. Lists"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Lists"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Applet> a cov:Clause ;
+    cov:clauseNumber "a_module_Applet" ;
+    cov:clauseTitle "F.3.2. Applet"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Applet"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Presentation> a cov:Clause ;
+    cov:clauseNumber "a_module_Presentation" ;
+    cov:clauseTitle "F.3.3.1. Presentation"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Presentation"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Edit> a cov:Clause ;
+    cov:clauseNumber "a_module_Edit" ;
+    cov:clauseTitle "F.3.3.2. Edit"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Edit"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Bi-directional_Text> a cov:Clause ;
+    cov:clauseNumber "a_module_Bi-directional_Text" ;
+    cov:clauseTitle "F.3.3.3. Bi-directional Text"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Bi-directional_Text"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Basic_Forms> a cov:Clause ;
+    cov:clauseNumber "a_module_Basic_Forms" ;
+    cov:clauseTitle "F.3.4.1. Basic Forms"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Basic_Forms"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Forms> a cov:Clause ;
+    cov:clauseNumber "a_module_Forms" ;
+    cov:clauseTitle "F.3.4.2. Forms"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Forms"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Basic_Tables> a cov:Clause ;
+    cov:clauseNumber "a_module_Basic_Tables" ;
+    cov:clauseTitle "F.3.5.1. Basic Tables"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Basic_Tables"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Tables> a cov:Clause ;
+    cov:clauseNumber "a_module_Tables" ;
+    cov:clauseTitle "F.3.5.2. Tables"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Tables"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Image> a cov:Clause ;
+    cov:clauseNumber "a_module_Image" ;
+    cov:clauseTitle "F.3.6. Image"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Image"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Client-side_Image_Map> a cov:Clause ;
+    cov:clauseNumber "a_module_Client-side_Image_Map" ;
+    cov:clauseTitle "F.3.7. Client-side Image Map"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Client-side_Image_Map"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Server-side_Image_Map> a cov:Clause ;
+    cov:clauseNumber "a_module_Server-side_Image_Map" ;
+    cov:clauseTitle "F.3.8. Server-side Image Map"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Server-side_Image_Map"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Object> a cov:Clause ;
+    cov:clauseNumber "a_module_Object" ;
+    cov:clauseTitle "F.3.9. Object"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Object"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Frames> a cov:Clause ;
+    cov:clauseNumber "a_module_Frames" ;
+    cov:clauseTitle "F.3.10. Frames"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Frames"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Target> a cov:Clause ;
+    cov:clauseNumber "a_module_Target" ;
+    cov:clauseTitle "F.3.11. Target"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Target"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Iframe> a cov:Clause ;
+    cov:clauseNumber "a_module_Iframe" ;
+    cov:clauseTitle "F.3.12. Iframe"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Iframe"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Intrinsic_Events> a cov:Clause ;
+    cov:clauseNumber "a_module_Intrinsic_Events" ;
+    cov:clauseTitle "F.3.13. Intrinsic Events"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Intrinsic_Events"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Metainformation> a cov:Clause ;
+    cov:clauseNumber "a_module_Metainformation" ;
+    cov:clauseTitle "F.3.14. Metainformation"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Metainformation"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Scripting> a cov:Clause ;
+    cov:clauseNumber "a_module_Scripting" ;
+    cov:clauseTitle "F.3.15. Scripting"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Scripting"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Style_Sheet> a cov:Clause ;
+    cov:clauseNumber "a_module_Style_Sheet" ;
+    cov:clauseTitle "F.3.16. Style Sheet"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Style_Sheet"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Style_Attribute> a cov:Clause ;
+    cov:clauseNumber "a_module_Style_Attribute" ;
+    cov:clauseTitle "F.3.17. Style Attribute"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Style_Attribute"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Link> a cov:Clause ;
+    cov:clauseNumber "a_module_Link" ;
+    cov:clauseTitle "F.3.18. Link"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Link"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Base> a cov:Clause ;
+    cov:clauseNumber "a_module_Base" ;
+    cov:clauseTitle "F.3.19. Base"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Base"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Name_Identification> a cov:Clause ;
+    cov:clauseNumber "a_module_Name_Identification" ;
+    cov:clauseTitle "F.3.20. Name Identification"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Name_Identification"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Legacy> a cov:Clause ;
+    cov:clauseNumber "a_module_Legacy" ;
+    cov:clauseTitle "F.3.21. Legacy"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Legacy"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Block_Phrasal> a cov:Clause ;
+    cov:clauseNumber "a_module_Block_Phrasal" ;
+    cov:clauseTitle "F.4.1. Block Phrasal"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Block_Phrasal"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Block_Presentational> a cov:Clause ;
+    cov:clauseNumber "a_module_Block_Presentational" ;
+    cov:clauseTitle "F.4.2. Block Presentational"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Block_Presentational"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Block_Structural> a cov:Clause ;
+    cov:clauseNumber "a_module_Block_Structural" ;
+    cov:clauseTitle "F.4.3. Block Structural"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Block_Structural"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Inline_Phrasal> a cov:Clause ;
+    cov:clauseNumber "a_module_Inline_Phrasal" ;
+    cov:clauseTitle "F.4.4. Inline Phrasal"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Inline_Phrasal"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Inline_Presentational> a cov:Clause ;
+    cov:clauseNumber "a_module_Inline_Presentational" ;
+    cov:clauseTitle "F.4.5. Inline Presentational"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Inline_Presentational"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Inline_Structural> a cov:Clause ;
+    cov:clauseNumber "a_module_Inline_Structural" ;
+    cov:clauseTitle "F.4.6. Inline Structural"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Inline_Structural"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Param> a cov:Clause ;
+    cov:clauseNumber "a_module_Param" ;
+    cov:clauseTitle "F.4.7. Param"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Param"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_module_Legacy_Redeclarations> a cov:Clause ;
+    cov:clauseNumber "a_module_Legacy_Redeclarations" ;
+    cov:clauseTitle "F.4.8. Legacy Redeclarations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P4" ;
+    cov:isLeaf true ;
+    rdfs:label "a_module_Legacy_Redeclarations"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_normrefs> a cov:Clause ;
+    cov:clauseNumber "a_normrefs" ;
+    cov:clauseTitle "G.1. Normative References"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "a_normrefs"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_inforefs> a cov:Clause ;
+    cov:clauseNumber "a_inforefs" ;
+    cov:clauseTitle "G.2. Informative References"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "a_inforefs"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_req_granularity> a cov:Clause ;
+    cov:clauseNumber "s_req_granularity" ;
+    cov:clauseTitle "H.1.1. Granularity"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "s_req_granularity"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_req_composibility> a cov:Clause ;
+    cov:clauseNumber "s_req_composibility" ;
+    cov:clauseTitle "H.1.2. Composibility"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "s_req_composibility"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_req_easeofuse> a cov:Clause ;
+    cov:clauseNumber "s_req_easeofuse" ;
+    cov:clauseTitle "H.1.3. Ease of Use"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "s_req_easeofuse"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_req_compatibility> a cov:Clause ;
+    cov:clauseNumber "s_req_compatibility" ;
+    cov:clauseTitle "H.1.4. Compatibility"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "s_req_compatibility"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-s_req_conformance> a cov:Clause ;
+    cov:clauseNumber "s_req_conformance" ;
+    cov:clauseTitle "H.1.5. Conformance"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "s_req_conformance"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_acks> a cov:Clause ;
+    cov:clauseNumber "a_acks" ;
+    cov:clauseTitle "J. Acknowledgements"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "a_acks"@en .
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#Clause-a_changes> a cov:Clause ;
+    cov:clauseNumber "a_changes" ;
+    cov:clauseTitle "I. Changes from XHTML Modularization 1.0"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P5" ;
+    cov:isLeaf true ;
+    rdfs:label "a_changes"@en .
+

@@ -1,0 +1,192 @@
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Citation records. This module is not loaded by the reasoned gate.
+# A reasoned module does not import it, so a differing edition string cannot
+# fail the edition check. Nothing here is an owl:imports of a T2 ontology.
+# Wave-10 siblings are not on main. They are cited and not imported.
+# No w3id.org IRI is minted. Repository IRIs use https://hiltonroscoe.com/ns/gufo/.
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> , <https://hiltonroscoe.com/ns/gufo/citation#> ;
+    rdfs:label "XHTML modularization citation records"@en ;
+    rdfs:comment "Bookkeeping for the reference rows. Not part of the reasoned module list."@en .
+
+# --- T2: ontology on main, different edition, not imported ---
+
+xhtmlmod:citedXml10 a markup:ReferencedPublication ;
+    rdfs:label "XML 1.0 (Fourth Edition)"@en ;
+    cit:citedEdition "XML 1.0 (Fourth Edition), 16 August 2006" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml#> ;
+    rdfs:comment "T2. Not imported. Element, attribute, document, content model, document type, and parse align in ontology/alignment.ttl."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xml#> cit:modeledEdition "XML 1.0 (Fifth Edition), 26 November 2008" .
+
+xhtmlmod:citedXmlns a markup:ReferencedPublication ;
+    rdfs:label "Namespaces in XML (Second Edition)"@en ;
+    cit:citedEdition "Namespaces in XML (Second Edition), 17 August 2006" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlns#> ;
+    rdfs:comment "T2. Not imported. This recommendation fixes one namespace name and declares no expanded-name class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xmlns#> cit:modeledEdition "Namespaces in XML 1.0 (Third Edition), 8 December 2009" .
+
+xhtmlmod:citedXsdStructures a markup:ReferencedPublication ;
+    rdfs:label "XML Schema Part 1: Structures (Second Edition)"@en ;
+    cit:citedEdition "XML Schema Part 1: Structures (Second Edition), 28 October 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xsdstr#> ;
+    rdfs:comment "T2. Not imported. A schema module is an implementation document of this recommendation, not an XSD component."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xsdstr#> cit:modeledEdition "XSD 1.1 Part 1: Structures, 5 April 2012" .
+
+xhtmlmod:citedXsdDatatypes a markup:ReferencedPublication ;
+    rdfs:label "XML Schema Part 2: Datatypes (Second Edition)"@en ;
+    cit:citedEdition "XML Schema Part 2: Datatypes (Second Edition), 28 October 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xsddt#> ;
+    rdfs:comment "T2. Not imported. The URI attribute datatype names anyURI. This ontology declares no second anyURI class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xsddt#> cit:modeledEdition "XSD 1.1 Part 2: Datatypes, 5 April 2012" .
+
+xhtmlmod:citedSgml a markup:ReferencedPublication ;
+    rdfs:label "ISO 8879:1986"@en ;
+    cit:citedEdition "ISO 8879:1986" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/sgml#> ;
+    rdfs:comment "T2, informative. Not imported. No SGML class is declared here."@en .
+
+<https://hiltonroscoe.com/ns/gufo/sgml#> cit:modeledEdition "ISO 8879:1986 with Cor.1:1996 and Cor.2:1999" .
+
+xhtmlmod:citedXlink10 a markup:ReferencedPublication ;
+    rdfs:label "XLink 1.0"@en ;
+    cit:citedEdition "XLink 1.0, 27 June 2001" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xlink#> ;
+    rdfs:comment "T2, informative. Not imported."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xlink#> cit:modeledEdition "XLink 1.1, 6 May 2010" .
+
+xhtmlmod:citedStylesheetAssoc a markup:ReferencedPublication ;
+    rdfs:label "Associating Style Sheets with XML documents 1.0"@en ;
+    cit:citedEdition "Associating Style Sheets with XML documents 1.0, 29 June 1999" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlss#> ;
+    rdfs:comment "T2, informative. Not imported."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xmlss#> cit:modeledEdition "Associating Style Sheets with XML documents 1.0 (Second Edition), 28 October 2010" .
+
+# --- T4: same document, or no class of that owner, so no import ---
+
+xhtmlmod:citedRfc3986 a markup:ReferencedPublication ;
+    rdfs:label "RFC 3986"@en ;
+    cit:citedEdition "RFC 3986, January 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/uri#> ;
+    rdfs:comment "T4. The URI attribute datatype is not a URI class, so this ontology does not import the URI ontology."@en .
+
+<https://hiltonroscoe.com/ns/gufo/uri#> cit:modeledEdition "RFC 3986, STD 66, January 2005" .
+
+xhtmlmod:citedRfc3987 a markup:ReferencedPublication ;
+    rdfs:label "RFC 3987"@en ;
+    cit:citedEdition "RFC 3987, January 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/iri#> ;
+    rdfs:comment "T4. This ontology declares no IRI class, so it does not import the IRI ontology."@en .
+
+<https://hiltonroscoe.com/ns/gufo/iri#> cit:modeledEdition "RFC 3987, January 2005" .
+
+xhtmlmod:citedBcp47 a markup:ReferencedPublication ;
+    rdfs:label "BCP 47"@en ;
+    cit:citedEdition "BCP 47, RFC 5646" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/bcp47#> ;
+    rdfs:comment "T4. The language-code attribute datatype is not a language-tag class, so this ontology does not import the BCP 47 ontology."@en .
+
+<https://hiltonroscoe.com/ns/gufo/bcp47#> cit:modeledEdition "RFC 5646 and RFC 4647" .
+
+# --- T4: no ontology on main, or a sibling that is not on main ---
+
+xhtmlmod:citedXhtml10 a markup:ReferencedPublication ;
+    rdfs:label "XHTML 1.0 (Second Edition)"@en ;
+    cit:citedEdition "XHTML 1.0 (Second Edition), revised 1 August 2002" ;
+    rdfs:comment "T4. No ontology."@en .
+
+xhtmlmod:citedHtml401 a markup:ReferencedPublication ;
+    rdfs:label "HTML 4.01"@en ;
+    cit:citedEdition "HTML 4.01, 24 December 1999" ;
+    rdfs:comment "T4. gufo-html is a wave-10 sibling and is not on main. Not imported."@en .
+
+xhtmlmod:citedCss2 a markup:ReferencedPublication ;
+    rdfs:label "CSS2"@en ;
+    cit:citedEdition "Cascading Style Sheets, level 2, 12 May 1998" ;
+    rdfs:comment "T4. gufo-css-core is a wave-10 sibling and is not on main. Not imported."@en .
+
+xhtmlmod:citedDom1 a markup:ReferencedPublication ;
+    rdfs:label "DOM Level 1"@en ;
+    cit:citedEdition "Document Object Model (DOM) Level 1, 1 October 1998" ;
+    rdfs:comment "T4. gufo-dom is a wave-10 sibling and is not on main. Not imported."@en .
+
+xhtmlmod:citedRfc2119 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2119"@en ;
+    cit:citedEdition "RFC 2119, March 1997" ;
+    rdfs:comment "T4. No ontology."@en .
+
+xhtmlmod:citedRfc2045 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2045"@en ;
+    cit:citedEdition "RFC 2045, November 1996" ;
+    rdfs:comment "T4. No ontology."@en .
+
+xhtmlmod:citedRfc2616 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2616"@en ;
+    cit:citedEdition "RFC 2616, June 1999" ;
+    rdfs:comment "T4. No ontology."@en .
+
+xhtmlmod:citedRfc1738 a markup:ReferencedPublication ;
+    rdfs:label "RFC 1738"@en ;
+    cit:citedEdition "RFC 1738, December 1994" ;
+    rdfs:comment "T4. No ontology."@en .
+
+xhtmlmod:citedRfc1808 a markup:ReferencedPublication ;
+    rdfs:label "RFC 1808"@en ;
+    cit:citedEdition "RFC 1808, June 1995" ;
+    rdfs:comment "T4. The recommendation notes that RFC 3986 and RFC 3987 obsolete this RFC. No ontology."@en .
+
+xhtmlmod:citedIso10646 a markup:ReferencedPublication ;
+    rdfs:label "ISO/IEC 10646"@en ;
+    cit:citedEdition "ISO/IEC 10646:2003, as amended" ;
+    rdfs:comment "T4. As amended does not name one modeled edition. No character-code class."@en .
+
+xhtmlmod:citedUnicode a markup:ReferencedPublication ;
+    rdfs:label "Unicode 4.1"@en ;
+    cit:citedEdition "The Unicode Standard, Version 4.1, as updated from time to time" ;
+    rdfs:comment "T4. As updated from time to time does not name one modeled edition."@en .
+
+xhtmlmod:citedSrgb a markup:ReferencedPublication ;
+    rdfs:label "sRGB"@en ;
+    cit:citedEdition "A Standard Default Color Space for the Internet - sRGB, 5 November 1996" ;
+    rdfs:comment "T4. No ontology."@en .
+
+xhtmlmod:citedMod11First a markup:ReferencedPublication ;
+    rdfs:label "XHTML Modularization 1.1 (First Edition)"@en ;
+    cit:citedEdition "XHTML Modularization 1.1, 8 October 2008" ;
+    rdfs:comment "T4. Superseded by the pinned Second Edition. Not markup:amends. No ontology of that edition."@en .
+
+xhtmlmod:citedMod10 a markup:ReferencedPublication ;
+    rdfs:label "XHTML Modularization 1.0"@en ;
+    cit:citedEdition "Modularization of XHTML, 10 April 2001" ;
+    rdfs:comment "T4. Not markup:amends. No ontology of that edition."@en .
+
+xhtmlmod:citedMathml2 a markup:ReferencedPublication ;
+    rdfs:label "MathML 2.0 (Second Edition)"@en ;
+    cit:citedEdition "Mathematical Markup Language (MathML) Version 2.0 (Second Edition), 21 October 2003" ;
+    rdfs:comment "T4, informative. Not imported."@en .
+
+xhtmlmod:citedSmil a markup:ReferencedPublication ;
+    rdfs:label "SMIL"@en ;
+    cit:citedEdition "Synchronized Multimedia Integration Language (SMIL)" ;
+    rdfs:comment "T4, informative. The recommendation does not pin one SMIL edition. Not imported."@en .
+
+xhtmlmod:citedXhtmlBasic a markup:ReferencedPublication ;
+    rdfs:label "XHTML Basic"@en ;
+    cit:citedEdition "XHTML Basic" ;
+    rdfs:comment "T4, informative. The recommendation does not pin one XHTML Basic edition. Not imported."@en .
+
+xhtmlmod:citedXhtml11 a markup:ReferencedPublication ;
+    rdfs:label "XHTML 1.1"@en ;
+    cit:citedEdition "XHTML 1.1 - Module-based XHTML, 31 May 2001" ;
+    rdfs:comment "T4, informative. A latest-version link does not select this dated edition. Not imported."@en .

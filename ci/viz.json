@@ -1,0 +1,11 @@
+{
+  "title": "XHTML Modularization 1.1 (Second Edition)",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "framework": "framework.ttl",
+    "conformance": "conformance.ttl",
+    "catalog": "catalog.ttl",
+    "alignment": "alignment.ttl",
+    "examples": "examples-abox.ttl"
+  }
+}
