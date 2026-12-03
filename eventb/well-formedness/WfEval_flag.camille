@@ -1,0 +1,34 @@
+machine WfEval_flag /* Superposition refinement. phase is retained. evaluatedFlag is new. The gluing invariant is phase = evaluated exactly when evaluatedFlag is TRUE. */
+
+refines WfEval
+
+sees WfCtx
+
+variables
+  phase /* Current processing phase. */
+  evaluatedFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag evaluatedFlag∈BOOL
+  @glue phase=evaluated⇔evaluatedFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_flag evaluatedFlag ≔ FALSE
+  end
+
+  event evaluate /* Refines the abstract event and sets the flag. */
+  refines evaluate
+  any agent
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  then
+  @act_phase phase ≔ evaluated
+  @act_flag evaluatedFlag ≔ TRUE
+  end
+
+end

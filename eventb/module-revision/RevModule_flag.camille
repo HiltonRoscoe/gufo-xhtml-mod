@@ -1,0 +1,38 @@
+machine RevModule_flag /* Superposition refinement. phase and kept are retained. revisedFlag is new. */
+
+refines RevModule
+
+sees RevCtx
+
+variables
+  phase /* Current processing phase. */
+  kept /* Earlier public identifiers remain available. */
+  revisedFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_kept kept∈BOOL
+  @remain kept=TRUE /* The revision does not withdraw the earlier identifier. */
+  @typing_flag revisedFlag∈BOOL
+  @glue phase=updated⇔revisedFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ current
+  @init_kept kept ≔ TRUE
+  @init_flag revisedFlag ≔ FALSE
+  end
+
+  event revise /* Refines the abstract event and sets the flag. */
+  refines revise
+  any earlier
+  where
+  @grd_phase phase=current
+  @grd_earlier earlier∈Ident
+  then
+  @act_phase phase ≔ updated
+  @act_flag revisedFlag ≔ TRUE
+  end
+
+end

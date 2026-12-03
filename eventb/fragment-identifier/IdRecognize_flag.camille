@@ -1,0 +1,36 @@
+machine IdRecognize_flag /* Superposition refinement. phase is retained. onlyIdFlag is new. */
+
+refines IdRecognize
+
+sees IdCtx
+
+variables
+  phase /* Current processing phase. */
+  onlyIdFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag onlyIdFlag∈BOOL
+  @glue phase=onlyId⇔onlyIdFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_flag onlyIdFlag ≔ FALSE
+  end
+
+  event recognizeId /* Refines the abstract event and sets the flag. */
+  refines recognizeId
+  any agent generic
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_generic_type generic∈BOOL
+  @grd_generic generic=TRUE
+  then
+  @act_phase phase ≔ onlyId
+  @act_flag onlyIdFlag ≔ TRUE
+  end
+
+end

@@ -1,0 +1,13 @@
+context QrCtx /* Phase is machine state for a qualified attribute reference on an added element. */
+
+sets
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  plain
+  qualified
+
+axioms
+  @phases partition(Phase,{plain},{qualified}) /* The two phases are distinct and exhaust Phase. */
+
+end

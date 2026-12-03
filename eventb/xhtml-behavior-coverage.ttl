@@ -1,0 +1,1044 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix xhtmlmod: <https://hiltonroscoe.com/ns/gufo/xhtmlmod#> .
+
+# Behavioral sentences of XHTML Modularization 1.1 Second Edition considered for Rodin.
+# Not part of the reasoned ontology. The spine does not import this document or the vocabulary.
+# Rows name OWL IRIs. They do not owl:imports the spine or any closure module.
+
+<https://hiltonroscoe.com/ns/gufo/xhtmlmod#eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "XHTML Modularization 1.1 Event-B coverage"@en ;
+    rdfs:comment "Sentences of the user-agent, document-conformance, module-evolution, and attribute-collection behavior. Camille under eventb/ is the source."@en .
+
+xhtmlmod:EventB-well-formedness-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "WfCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#WellFormednessEvaluation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology. This context does not restate subclass axioms."@en ;
+    rdfs:label "well-formedness-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-well-formedness-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WfCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are pending and evaluated. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "well-formedness-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-well-formedness-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:WellFormednessEvaluation ;
+    ebcov:rodinComponent "WfEval.bum" ;
+    ebcov:rodinElement "evaluate" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:action "phase ≔ evaluated" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#WellFormednessEvaluation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: while evaluation is pending, an evaluation completes. The edition requires a user agent to parse and evaluate a document for well-formedness. The after-state is that the evaluation completed. The document class is not in this closure, so no document set is declared."@en ;
+    rdfs:label "well-formedness-event Event-B coverage"@en .
+
+xhtmlmod:EventB-well-formedness-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:WellFormednessEvaluation ;
+    ebcov:rodinComponent "WfEval_flag.bum" ;
+    ebcov:rodinElement "evaluate" ;
+    ebcov:refines "evaluate" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:action "phase ≔ evaluated" ;
+    ebcov:action "evaluatedFlag ≔ TRUE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#WellFormednessEvaluation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: while evaluation is pending, an evaluation completes. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "well-formedness-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-well-formedness-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:WellFormednessEvaluation ;
+    ebcov:rodinComponent "WfEval_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#WellFormednessEvaluation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is evaluated exactly when evaluatedFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "well-formedness-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-well-formedness-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:WellFormednessEvaluation ;
+    ebcov:rodinComponent "WfEval_flag.bum" ;
+    ebcov:rodinElement "evaluatedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#WellFormednessEvaluation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: evaluatedFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "well-formedness-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-validation-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "ValCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology. This context does not restate subclass axioms."@en ;
+    rdfs:label "validation-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-validation-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "ValCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are idle and checked. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "validation-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-validation-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:Validation ;
+    ebcov:rodinComponent "ValCheck.bum" ;
+    ebcov:rodinElement "validate" ;
+    ebcov:guard "phase=idle" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "claim∈BOOL" ;
+    ebcov:guard "claim=TRUE" ;
+    ebcov:action "phase ≔ checked" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when the agent claims to validate and the check is idle, the check completes. The edition requires a validating claim to lead to validation against the referenced schemas. Failure behavior is not defined, so this event has one after-state."@en ;
+    rdfs:label "validation-event Event-B coverage"@en .
+
+xhtmlmod:EventB-validation-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:Validation ;
+    ebcov:rodinComponent "ValCheck_flag.bum" ;
+    ebcov:rodinElement "validate" ;
+    ebcov:refines "validate" ;
+    ebcov:guard "phase=idle" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "claim∈BOOL" ;
+    ebcov:guard "claim=TRUE" ;
+    ebcov:action "phase ≔ checked" ;
+    ebcov:action "checkedFlag ≔ TRUE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when the agent claims to validate and the check is idle, the check completes. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "validation-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-validation-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:Validation ;
+    ebcov:rodinComponent "ValCheck_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is checked exactly when checkedFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "validation-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-validation-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:Validation ;
+    ebcov:rodinComponent "ValCheck_flag.bum" ;
+    ebcov:rodinElement "checkedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: checkedFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "validation-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-fragment-identifier-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "IdCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology. This context does not restate subclass axioms."@en ;
+    rdfs:label "fragment-identifier-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-fragment-identifier-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "IdCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are pending and onlyId. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "fragment-identifier-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-fragment-identifier-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "IdRecognize.bum" ;
+    ebcov:rodinElement "recognizeId" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "generic∈BOOL" ;
+    ebcov:guard "generic=TRUE" ;
+    ebcov:action "phase ≔ onlyId" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when a document is processed as generic XML, fragment-identifier recognition is limited to ID attributes. The attribute-type class is not in this closure. The after-state is the phase onlyId, which is machine state."@en ;
+    rdfs:label "fragment-identifier-event Event-B coverage"@en .
+
+xhtmlmod:EventB-fragment-identifier-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "IdRecognize_flag.bum" ;
+    ebcov:rodinElement "recognizeId" ;
+    ebcov:refines "recognizeId" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "generic∈BOOL" ;
+    ebcov:guard "generic=TRUE" ;
+    ebcov:action "phase ≔ onlyId" ;
+    ebcov:action "onlyIdFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when a document is processed as generic XML, fragment-identifier recognition is limited to ID attributes. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "fragment-identifier-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-fragment-identifier-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "IdRecognize_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is onlyId exactly when onlyIdFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "fragment-identifier-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-fragment-identifier-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "IdRecognize_flag.bum" ;
+    ebcov:rodinElement "onlyIdFlag" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: onlyIdFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "fragment-identifier-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-element-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "ElCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology. This context does not restate subclass axioms."@en ;
+    rdfs:label "unknown-element-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-element-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "ElCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are pending and continued. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "unknown-element-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-element-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "ElContinue.bum" ;
+    ebcov:rodinElement "continueChildren" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "recognized∈BOOL" ;
+    ebcov:guard "recognized=FALSE" ;
+    ebcov:action "phase ≔ continued" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when an element is not recognized, processing of its children continues. The element class is not in this closure. The continuation is machine state. This edition does not add a separate text-presentation outcome."@en ;
+    rdfs:label "unknown-element-event Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-element-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "ElContinue_flag.bum" ;
+    ebcov:rodinElement "continueChildren" ;
+    ebcov:refines "continueChildren" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "recognized∈BOOL" ;
+    ebcov:guard "recognized=FALSE" ;
+    ebcov:action "phase ≔ continued" ;
+    ebcov:action "continuedFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when an element is not recognized, processing of its children continues. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "unknown-element-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-element-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "ElContinue_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is continued exactly when continuedFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "unknown-element-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-element-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "ElContinue_flag.bum" ;
+    ebcov:rodinElement "continuedFlag" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: continuedFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "unknown-element-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-attribute-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "AtCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology. This context does not restate subclass axioms."@en ;
+    rdfs:label "unknown-attribute-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-attribute-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "AtCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are pending and ignored. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "unknown-attribute-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-attribute-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "AtIgnore.bum" ;
+    ebcov:rodinElement "ignoreAttribute" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "recognized∈BOOL" ;
+    ebcov:guard "recognized=FALSE" ;
+    ebcov:action "phase ≔ ignored" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when an attribute is not recognized, the attribute specification is ignored. The attribute class is not in this closure. The ignored phase is machine state."@en ;
+    rdfs:label "unknown-attribute-event Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-attribute-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "AtIgnore_flag.bum" ;
+    ebcov:rodinElement "ignoreAttribute" ;
+    ebcov:refines "ignoreAttribute" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "recognized∈BOOL" ;
+    ebcov:guard "recognized=FALSE" ;
+    ebcov:action "phase ≔ ignored" ;
+    ebcov:action "ignoredFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when an attribute is not recognized, the attribute specification is ignored. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "unknown-attribute-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-attribute-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "AtIgnore_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is ignored exactly when ignoredFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "unknown-attribute-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-unknown-attribute-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "AtIgnore_flag.bum" ;
+    ebcov:rodinElement "ignoredFlag" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: ignoredFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "unknown-attribute-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-undeclared-entity-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "EnCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology. This context does not restate subclass axioms."@en ;
+    rdfs:label "undeclared-entity-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-undeclared-entity-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "EnCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are pending and literal. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "undeclared-entity-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-undeclared-entity-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "EnLiteral.bum" ;
+    ebcov:rodinElement "renderLiteral" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "predefined∈BOOL" ;
+    ebcov:guard "predefined=FALSE" ;
+    ebcov:guard "declared∈BOOL" ;
+    ebcov:guard "declared=FALSE" ;
+    ebcov:action "phase ≔ literal" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when an entity reference is not predefined and has no processed declaration, it is rendered as its source characters. There is one after-state, literal rendering. The entity class is not in this closure."@en ;
+    rdfs:label "undeclared-entity-event Event-B coverage"@en .
+
+xhtmlmod:EventB-undeclared-entity-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "EnLiteral_flag.bum" ;
+    ebcov:rodinElement "renderLiteral" ;
+    ebcov:refines "renderLiteral" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "predefined∈BOOL" ;
+    ebcov:guard "predefined=FALSE" ;
+    ebcov:guard "declared∈BOOL" ;
+    ebcov:guard "declared=FALSE" ;
+    ebcov:action "phase ≔ literal" ;
+    ebcov:action "literalFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when an entity reference is not predefined and has no processed declaration, it is rendered as its source characters. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "undeclared-entity-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-undeclared-entity-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "EnLiteral_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is literal exactly when literalFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "undeclared-entity-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-undeclared-entity-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "EnLiteral_flag.bum" ;
+    ebcov:rodinElement "literalFlag" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: literalFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "undeclared-entity-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-unrenderable-character-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "UrCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology. This context does not restate subclass axioms."@en ;
+    rdfs:label "unrenderable-character-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-unrenderable-character-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "UrCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are pending and abnormal. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "unrenderable-character-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-unrenderable-character-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "UrMark.bum" ;
+    ebcov:rodinElement "markAbnormal" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "recognized∈BOOL" ;
+    ebcov:guard "recognized=TRUE" ;
+    ebcov:guard "renderable∈BOOL" ;
+    ebcov:guard "renderable=FALSE" ;
+    ebcov:action "phase ≔ abnormal" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when a recognized character cannot be rendered, the rendering shows that normal rendering did not take place. The edition names that visible outcome and does not choose a particular replacement glyph."@en ;
+    rdfs:label "unrenderable-character-event Event-B coverage"@en .
+
+xhtmlmod:EventB-unrenderable-character-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "UrMark_flag.bum" ;
+    ebcov:rodinElement "markAbnormal" ;
+    ebcov:refines "markAbnormal" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "recognized∈BOOL" ;
+    ebcov:guard "recognized=TRUE" ;
+    ebcov:guard "renderable∈BOOL" ;
+    ebcov:guard "renderable=FALSE" ;
+    ebcov:action "phase ≔ abnormal" ;
+    ebcov:action "abnormalFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when a recognized character cannot be rendered, the rendering shows that normal rendering did not take place. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "unrenderable-character-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-unrenderable-character-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "UrMark_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is abnormal exactly when abnormalFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "unrenderable-character-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-unrenderable-character-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "UrMark_flag.bum" ;
+    ebcov:rodinElement "abnormalFlag" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: abnormalFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "unrenderable-character-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-module-revision-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "RevCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are current and updated. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "module-revision-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-module-revision-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:ModuleRevision ;
+    ebcov:rodinComponent "RevModule.bum" ;
+    ebcov:rodinElement "revise" ;
+    ebcov:guard "phase=current" ;
+    ebcov:guard "earlier∈Ident" ;
+    ebcov:action "phase ≔ updated" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: when a module revision is current, the identifiers are updated and the earlier identifier remains. The formal public identifier and the system identifier are both updated by their version field. The system identifier has no class, so it is not a separate carrier. The kept flag stays true, which is the earlier identifier remaining available."@en ;
+    rdfs:label "module-revision-event Event-B coverage"@en .
+
+xhtmlmod:EventB-module-revision-remain a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:ModuleRevision ;
+    ebcov:rodinComponent "RevModule.bum" ;
+    ebcov:rodinElement "remain" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: the retained flag stays true. Earlier identifiers stay available through the revision. The event does not assign kept."@en ;
+    rdfs:label "module-revision-remain Event-B coverage"@en .
+
+xhtmlmod:EventB-module-revision-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:ModuleRevision ;
+    ebcov:rodinComponent "RevModule_flag.bum" ;
+    ebcov:rodinElement "revise" ;
+    ebcov:refines "revise" ;
+    ebcov:guard "phase=current" ;
+    ebcov:guard "earlier∈Ident" ;
+    ebcov:action "phase ≔ updated" ;
+    ebcov:action "revisedFlag ≔ TRUE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: when a module revision is current, the identifiers are updated and the earlier identifier remains. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "module-revision-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-module-revision-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:ModuleRevision ;
+    ebcov:rodinComponent "RevModule_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: phase is updated exactly when revisedFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "module-revision-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-module-revision-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:ModuleRevision ;
+    ebcov:rodinComponent "RevModule_flag.bum" ;
+    ebcov:rodinElement "revisedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: revisedFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "module-revision-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-content-extension-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "ExtCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are before and extended. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "content-extension-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-content-extension-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "ExtModel.bum" ;
+    ebcov:rodinElement "extend" ;
+    ebcov:guard "phase=before" ;
+    ebcov:action "phase ≔ extended" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: when a content model is extended, every originally required element and attribute stays required. The element and attribute classes are not in the host-language or integration-set closure. The retained flag is machine state. One event covers both document-type kinds so the disjoint classes are not merged."@en ;
+    rdfs:label "content-extension-event Event-B coverage"@en .
+
+xhtmlmod:EventB-content-extension-remain a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "ExtModel.bum" ;
+    ebcov:rodinElement "remain" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the retained flag stays true. The original requirements remain. The event does not assign retained."@en ;
+    rdfs:label "content-extension-remain Event-B coverage"@en .
+
+xhtmlmod:EventB-content-extension-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ExtModel_flag.bum" ;
+    ebcov:rodinElement "extend" ;
+    ebcov:refines "extend" ;
+    ebcov:guard "phase=before" ;
+    ebcov:action "phase ≔ extended" ;
+    ebcov:action "extendedFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: when a content model is extended, every originally required element and attribute stays required. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "content-extension-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-content-extension-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ExtModel_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is extended exactly when extendedFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "content-extension-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-content-extension-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "ExtModel_flag.bum" ;
+    ebcov:rodinElement "extendedFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: extendedFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "content-extension-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-doctype-follow-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "FolCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are current and updated. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "doctype-follow-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-doctype-follow-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:PublicIdentifier ;
+    ebcov:rodinComponent "FolDoctype.bum" ;
+    ebcov:rodinElement "follow" ;
+    ebcov:guard "phase=current" ;
+    ebcov:guard "wants∈BOOL" ;
+    ebcov:guard "wants=TRUE" ;
+    ebcov:guard "earlier∈Ident" ;
+    ebcov:action "phase ≔ updated" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: when a document type takes the updated module functionality, its identifiers are updated. This is a different after-state from the module revision itself, so it is its own machine. The event class of the module revision is not reused."@en ;
+    rdfs:label "doctype-follow-event Event-B coverage"@en .
+
+xhtmlmod:EventB-doctype-follow-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:PublicIdentifier ;
+    ebcov:rodinComponent "FolDoctype_flag.bum" ;
+    ebcov:rodinElement "follow" ;
+    ebcov:refines "follow" ;
+    ebcov:guard "phase=current" ;
+    ebcov:guard "wants∈BOOL" ;
+    ebcov:guard "wants=TRUE" ;
+    ebcov:guard "earlier∈Ident" ;
+    ebcov:action "phase ≔ updated" ;
+    ebcov:action "followedFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: when a document type takes the updated module functionality, its identifiers are updated. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "doctype-follow-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-doctype-follow-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:PublicIdentifier ;
+    ebcov:rodinComponent "FolDoctype_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: phase is updated exactly when followedFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "doctype-follow-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-doctype-follow-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:PublicIdentifier ;
+    ebcov:rodinComponent "FolDoctype_flag.bum" ;
+    ebcov:rodinElement "followedFlag" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Transition; claim: followedFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "doctype-follow-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-attribute-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5.1" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "MisCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are plain and misuse. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "qualified-attribute-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-attribute-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5.1" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "MisUse.bum" ;
+    ebcov:rodinElement "noteMisuse" ;
+    ebcov:guard "phase=plain" ;
+    ebcov:guard "onXhtml∈BOOL" ;
+    ebcov:guard "onXhtml=TRUE" ;
+    ebcov:guard "qualified∈BOOL" ;
+    ebcov:guard "qualified=TRUE" ;
+    ebcov:action "phase ≔ misuse" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: when an XHTML-namespace-qualified attribute is used on an element already in the XHTML namespace, the use is an error. The situation class is declared in the conformance module, and the attribute-collection closure does not import that module. The error flag is machine state. This machine does not reclassify the situation."@en ;
+    rdfs:label "qualified-attribute-event Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-attribute-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5.1" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "MisUse_flag.bum" ;
+    ebcov:rodinElement "noteMisuse" ;
+    ebcov:refines "noteMisuse" ;
+    ebcov:guard "phase=plain" ;
+    ebcov:guard "onXhtml∈BOOL" ;
+    ebcov:guard "onXhtml=TRUE" ;
+    ebcov:guard "qualified∈BOOL" ;
+    ebcov:guard "qualified=TRUE" ;
+    ebcov:action "phase ≔ misuse" ;
+    ebcov:action "misuseFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: when an XHTML-namespace-qualified attribute is used on an element already in the XHTML namespace, the use is an error. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "qualified-attribute-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-attribute-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5.1" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "MisUse_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is misuse exactly when misuseFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "qualified-attribute-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-attribute-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5.1" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "MisUse_flag.bum" ;
+    ebcov:rodinElement "misuseFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: misuseFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "qualified-attribute-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-reference-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "QrCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are plain and qualified. Phase is machine state. It is not a gUFO class and not a copy of an OWL enumeration."@en ;
+    rdfs:label "qualified-reference-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-reference-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "QrRef.bum" ;
+    ebcov:rodinElement "qualify" ;
+    ebcov:guard "phase=plain" ;
+    ebcov:guard "additional∈BOOL" ;
+    ebcov:guard "additional=TRUE" ;
+    ebcov:guard "included∈BOOL" ;
+    ebcov:guard "included=TRUE" ;
+    ebcov:action "phase ≔ qualified" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: when an included attribute is used on an added element, the reference is namespace-qualified and the semantics stay the same. The attribute class is not in this closure. The qualified phase and the same-semantics flag are machine state."@en ;
+    rdfs:label "qualified-reference-event Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-reference-remain a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "QrRef.bum" ;
+    ebcov:rodinElement "same" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the retained flag stays true. The semantics stay the same. The event does not assign sameSem."@en ;
+    rdfs:label "qualified-reference-remain Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-reference-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "QrRef_flag.bum" ;
+    ebcov:rodinElement "qualify" ;
+    ebcov:refines "qualify" ;
+    ebcov:guard "phase=plain" ;
+    ebcov:guard "additional∈BOOL" ;
+    ebcov:guard "additional=TRUE" ;
+    ebcov:guard "included∈BOOL" ;
+    ebcov:guard "included=TRUE" ;
+    ebcov:action "phase ≔ qualified" ;
+    ebcov:action "qualifiedFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: when an included attribute is used on an added element, the reference is namespace-qualified and the semantics stay the same. The concrete event keeps the abstract guard and sets the flag as the phase changes."@en ;
+    rdfs:label "qualified-reference-flag-event Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-reference-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "QrRef_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is qualified exactly when qualifiedFlag is true. The phase variable is retained, so the equivalence is a gluing invariant."@en ;
+    rdfs:label "qualified-reference-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-qualified-reference-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "QrRef_flag.bum" ;
+    ebcov:rodinElement "qualifiedFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: qualifiedFlag is the concrete view of the after-state. The flag is not a new OWL class."@en ;
+    rdfs:label "qualified-reference-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-agent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "WsCtx.buc" ;
+    ebcov:rodinElement "Agent" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: the agent set is the carrier of the user-agent kind. The kind stays in the ontology."@en ;
+    rdfs:label "whitespace-agent Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WsCtx.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the phases are input and kept. Phase is machine state."@en ;
+    rdfs:label "whitespace-phase Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-space a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WsCtx.buc" ;
+    ebcov:rodinElement "Space" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: the xml:space values are default and preserve. Space is machine state. It is not a copy of an OWL enumeration."@en ;
+    rdfs:label "whitespace-space Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "machine" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "WsPreserve.bum" ;
+    ebcov:rodinElement "preserve" ;
+    ebcov:guard "phase=input" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:action "phase ≔ kept" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: on input, whitespace is preserved. The edition states this preservation directly. The character definition of whitespace is cited from XML and is not re-encoded here."@en ;
+    rdfs:label "whitespace-event Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-default a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "WsPreserve_flag.bum" ;
+    ebcov:rodinElement "preserveDefault" ;
+    ebcov:refines "preserve" ;
+    ebcov:guard "phase=input" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "mode∈Space" ;
+    ebcov:guard "mode=default" ;
+    ebcov:action "phase ≔ kept" ;
+    ebcov:action "preservedFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when xml:space is default, whitespace is preserved. default strengthens the input guard. The after-state remains kept, which is the abstract after-state."@en ;
+    rdfs:label "whitespace-default Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-explicit a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "WsPreserve_flag.bum" ;
+    ebcov:rodinElement "preserveExplicit" ;
+    ebcov:refines "preserve" ;
+    ebcov:guard "phase=input" ;
+    ebcov:guard "agent∈Agent" ;
+    ebcov:guard "mode∈Space" ;
+    ebcov:guard "mode=preserve" ;
+    ebcov:action "phase ≔ kept" ;
+    ebcov:action "preservedFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: when xml:space is preserve, whitespace is preserved. preserve strengthens the input guard. The after-state remains kept."@en ;
+    rdfs:label "whitespace-explicit Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "WsPreserve_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: phase is kept exactly when preservedFlag is true. The phase variable is retained."@en ;
+    rdfs:label "whitespace-glue Event-B coverage"@en .
+
+xhtmlmod:EventB-module-revision-ident a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:PublicIdentifier ;
+    ebcov:rodinComponent "RevCtx.buc" ;
+    ebcov:rodinElement "Ident" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Classification; claim: Ident is the set of public-identifier individuals. The Rodin set name does not copy the class local name. The class stays in the ontology."@en ;
+    rdfs:label "module-revision-ident Event-B coverage"@en .
+
+xhtmlmod:EventB-doctype-follow-ident a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "context" ;
+    ebcov:subject xhtmlmod:PublicIdentifier ;
+    ebcov:rodinComponent "FolCtx.buc" ;
+    ebcov:rodinElement "Ident" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Classification; claim: Ident is the set of public-identifier individuals. The document-type update uses the same class as the module revision and does not merge host-language with integration-set document types."@en ;
+    rdfs:label "doctype-follow-ident Event-B coverage"@en .
+
+xhtmlmod:EventB-whitespace-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rodinComponent "WsPreserve_flag.bum" ;
+    ebcov:rodinElement "preservedFlag" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Transition; claim: preservedFlag is the concrete view of preserved input whitespace. The flag is not a new OWL class."@en ;
+    rdfs:label "whitespace-flag Event-B coverage"@en .
+
+xhtmlmod:EventB-css-rendering a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/css#. On rendering, whitespace follows the cited CSS2 rules. The closure of the user-agent clause does not import that ontology. The css ontology tracks a later edition than the 12 May 1998 CSS2 citation, so this row does not import it."@en ;
+    rdfs:label "css-rendering Event-B coverage"@en .
+
+xhtmlmod:EventB-facilities a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Undetermined; claim: unresolved. A claim to support a facility must be consistent with that facility definition. The edition names no single after-value for the facilities taken together."@en ;
+    rdfs:label "facilities Event-B coverage"@en .
+
+xhtmlmod:EventB-invalid-document a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.4" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xhtmlmod:FamilyDocument ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#FamilyDocument; class: Undetermined; claim: unresolved. User-agent behavior for an invalid document is undefined. The user-agent class is not in the family-document closure, and the edition names no after-state to introduce."@en ;
+    rdfs:label "invalid-document Event-B coverage"@en .
+
+xhtmlmod:EventB-fragment-validation a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "1.3.4" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xhtmlmod:Validation ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation; class: Undetermined; claim: unresolved. Validating only fragments whose document types differ is outside this framework. The edition names no after-state for that case."@en ;
+    rdfs:label "fragment-validation Event-B coverage"@en .
+
+xhtmlmod:EventB-implementation-method a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/xhtmlmod#framework. A host-language or integration-set document type is defined with one of the implementation methods. That class is declared in the framework module, which this clause closure does not import. The closed pair is not copied into a machine."@en ;
+    rdfs:label "implementation-method Event-B coverage"@en .
+
+xhtmlmod:EventB-xmlns-value a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5.2.1" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/xhtmlmod#conformance. When an XHTML module uses xmlns, the value is the XHTML namespace name. The binding class is declared in the conformance module, and the structure-module closure does not import that module."@en ;
+    rdfs:label "xmlns-value Event-B coverage"@en .
+
+xhtmlmod:EventB-module-criteria a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.3" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:FamilyModule ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#FamilyModule; class: Classification; claim: a conforming module has a unique name, a prose definition that wins over a conflicting schema, and element names that are not reused except when identical, extended, or in another namespace. Those criteria are the family-module definition. The separate precedence class is in the conformance module, which this closure does not need because the family-module definition already states the precedence. This reading does not pick among the permitted name-reuse cases."@en ;
+    rdfs:label "module-criteria Event-B coverage"@en .
+
+xhtmlmod:EventB-parameter-entity a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.3" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xhtmlmod:DtdModule ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#DtdModule; class: Undetermined; claim: unresolved. A DTD module isolates parameter-entity names by a unique prefix or by another similar method. The edition does not choose one method, and the grammar is not a phase."@en ;
+    rdfs:label "parameter-entity Event-B coverage"@en .
+
+xhtmlmod:EventB-module-method a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.3" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:ImplementationMethod ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ImplementationMethod; class: Classification; claim: a module is defined with the closed pair of an XML DTD and an XML Schema. The enumeration stays in the ontology. It is not copied into a machine. The host-language and integration-set clauses are a separate row because their closure does not import this class."@en ;
+    rdfs:label "module-method Event-B coverage"@en .
+
+xhtmlmod:EventB-module-namespace a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.3" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:NamespaceName ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#NamespaceName; class: Classification; claim: a module's elements and attributes belong to an XML namespace, and a module from outside the W3C does not use the namespace of the W3C modules. The namespace name stays an abstract individual. The machine does not assign the character string."@en ;
+    rdfs:label "module-namespace Event-B coverage"@en .
+
+xhtmlmod:EventB-media-truncation a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4.3" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xhtmlmod:MediaDescriptor ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#MediaDescriptor; class: Transition; claim: each comma-separated media entry is truncated before the first character outside ASCII letters, digits, and hyphen, and then matched without regard to case. The Camille subset used here has no character strings and no sequences, so the truncation is not emitted. The recognized media tokens stay an open set in the ontology."@en ;
+    rdfs:label "media-truncation Event-B coverage"@en .
+
+xhtmlmod:EventB-media-ignore a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4.3" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xhtmlmod:MediaDescriptor ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#MediaDescriptor; class: Undetermined; claim: unresolved. A user agent may ignore a media entry that does not match a recognized descriptor. The edition does not choose whether the entry is ignored."@en ;
+    rdfs:label "media-ignore Event-B coverage"@en .
+
+xhtmlmod:EventB-link-interpretation a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4.3" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xhtmlmod:LinkType ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#LinkType; class: Undetermined; claim: unresolved. A user agent may interpret a link type in more than one way. The edition names no single after-state. The recognized tokens stay an open set."@en ;
+    rdfs:label "link-interpretation Event-B coverage"@en .
+
+xhtmlmod:EventB-host-inclusion a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:HostLanguageDocumentType ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#HostLanguageDocumentType; class: Classification; claim: a host-language document type includes the structure, hypertext, text, and list modules. The four inclusions are hasValue restrictions. There is no before-state and no after-state."@en ;
+    rdfs:label "host-inclusion Event-B coverage"@en .
+
+xhtmlmod:EventB-integration-inclusion a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:IntegrationSetDocumentType ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#IntegrationSetDocumentType; class: Classification; claim: an integration-set document type includes the hypertext, text, and list modules and is not required to include structure. The inclusions are hasValue restrictions. The two document-type classes stay disjoint."@en ;
+    rdfs:label "integration-inclusion Event-B coverage"@en .
+
+xhtmlmod:EventB-naming-rules a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.6" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:PublicIdentifier ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Classification; claim: a host-language public identifier begins with XHTML and an integration-set public identifier contains XHTML and does not begin with it. The identifier shape is stated on the classes. This reading does not rebuild the character constraints or merge the disjoint document types."@en ;
+    rdfs:label "naming-rules Event-B coverage"@en .
+
+xhtmlmod:EventB-additional-namespace a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.1" ;
+    ebcov:clauseNumber "3.2" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:AdditionalElementNamespace ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#AdditionalElementNamespace; class: Classification; claim: an element or attribute added beyond the included modules belongs to its own namespace. The rule is a constraint. The qualified-reference machine is the separate reference step and does not reclassify this constraint."@en ;
+    rdfs:label "additional-namespace Event-B coverage"@en .
+
+xhtmlmod:EventB-family-document a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.4" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:FamilyDocument ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#FamilyDocument; class: Classification; claim: a family document is a valid instance of a host-language document type. The restriction stays in the ontology. Invalid-document behavior is a separate unresolved row."@en ;
+    rdfs:label "family-document Event-B coverage"@en .
+
+xhtmlmod:EventB-user-agent-kind a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:UserAgent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: a user agent is a program that reads a family document. The kind stays in the ontology. No finer gUFO class applies. The machines do not reclassify it."@en ;
+    rdfs:label "user-agent-kind Event-B coverage"@en .
+
+xhtmlmod:EventB-evaluation-type a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.5" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:WellFormednessEvaluation ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#WellFormednessEvaluation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: well-formedness evaluation is an event type. The class stays an event type. The machine is the completion sequencing and does not reclassify the class."@en ;
+    rdfs:label "evaluation-type Event-B coverage"@en .
+
+xhtmlmod:EventB-validation-type a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "1.3.4" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:Validation ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#Validation; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#UserAgent; class: Classification; claim: validation is checking a document against the schema its document type names. The class stays an abstract individual type. The machine does not reclassify it and does not store a pass or fail verdict."@en ;
+    rdfs:label "validation-type Event-B coverage"@en .
+
+xhtmlmod:EventB-revision-type a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3.7" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:ModuleRevision ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xhtmlmod#ModuleRevision; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#PublicIdentifier; class: Classification; claim: a module revision replaces the module formal public identifier and its system identifier. The class stays an abstract individual type. The machine does not reclassify it. The earlier identifier remaining is the machine invariant, which the class does not deny."@en ;
+    rdfs:label "revision-type Event-B coverage"@en .
+
+xhtmlmod:EventB-attribute-collection a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5.1" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:AttributeCollection ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#AttributeCollection; class: Classification; claim: an attribute-collection name is editorial and its expansion is what binds. The collection is not a processing phase. The qualified-attribute error is a separate machine and does not use this class as an event."@en ;
+    rdfs:label "attribute-collection Event-B coverage"@en .
+
+xhtmlmod:EventB-formatting-separation a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "1.3.5" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xhtmlmod:FormattingSeparation ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xhtmlmod#FormattingSeparation; class: Classification; claim: this edition states no formatting-model requirement for presentation. There is no formatting event to introduce. Rendering whitespace is the separate CSS row."@en ;
+    rdfs:label "formatting-separation Event-B coverage"@en .

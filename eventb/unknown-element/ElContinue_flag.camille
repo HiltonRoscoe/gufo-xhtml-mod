@@ -1,0 +1,36 @@
+machine ElContinue_flag /* Superposition refinement. phase is retained. continuedFlag is new. */
+
+refines ElContinue
+
+sees ElCtx
+
+variables
+  phase /* Current processing phase. */
+  continuedFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag continuedFlag∈BOOL
+  @glue phase=continued⇔continuedFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_flag continuedFlag ≔ FALSE
+  end
+
+  event continueChildren /* Refines the abstract event and sets the flag. */
+  refines continueChildren
+  any agent recognized
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_recognized_type recognized∈BOOL
+  @grd_recognized recognized=FALSE
+  then
+  @act_phase phase ≔ continued
+  @act_flag continuedFlag ≔ TRUE
+  end
+
+end

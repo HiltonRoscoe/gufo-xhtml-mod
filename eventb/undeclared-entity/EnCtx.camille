@@ -1,0 +1,14 @@
+context EnCtx /* Carrier sets for an entity reference that is not predefined and has no processed declaration. */
+
+sets
+  Agent /* Individuals of the user-agent kind. The Rodin name is Agent so the component does not redeclare the class. */
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  pending
+  literal
+
+axioms
+  @phases partition(Phase,{pending},{literal}) /* The two phases are distinct and exhaust Phase. */
+
+end

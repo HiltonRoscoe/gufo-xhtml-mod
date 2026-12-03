@@ -1,0 +1,28 @@
+machine IdRecognize /* Abstract machine for fragment identifiers. Generic XML processing enables recognition that is limited to ID attributes. */
+
+sees IdCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event recognizeId /* Recognize fragment identifiers under generic XML processing. */
+  any agent generic
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_generic_type generic∈BOOL
+  @grd_generic generic=TRUE
+  then
+  @act_phase phase ≔ onlyId
+  end
+
+end

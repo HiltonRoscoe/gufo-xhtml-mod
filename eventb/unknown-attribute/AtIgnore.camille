@@ -1,0 +1,28 @@
+machine AtIgnore /* Abstract machine for an unrecognized attribute. The whole attribute specification is ignored. */
+
+sees AtCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event ignoreAttribute /* Ignore an unrecognized attribute specification. */
+  any agent recognized
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_recognized_type recognized∈BOOL
+  @grd_recognized recognized=FALSE
+  then
+  @act_phase phase ≔ ignored
+  end
+
+end

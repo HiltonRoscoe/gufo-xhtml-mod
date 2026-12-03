@@ -1,0 +1,36 @@
+machine FolDoctype_flag /* Superposition refinement. phase is retained. followedFlag is new. */
+
+refines FolDoctype
+
+sees FolCtx
+
+variables
+  phase /* Current processing phase. */
+  followedFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag followedFlag∈BOOL
+  @glue phase=updated⇔followedFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ current
+  @init_flag followedFlag ≔ FALSE
+  end
+
+  event follow /* Refines the abstract event and sets the flag. */
+  refines follow
+  any wants earlier
+  where
+  @grd_phase phase=current
+  @grd_wants_type wants∈BOOL
+  @grd_wants wants=TRUE
+  @grd_earlier earlier∈Ident
+  then
+  @act_phase phase ≔ updated
+  @act_flag followedFlag ≔ TRUE
+  end
+
+end

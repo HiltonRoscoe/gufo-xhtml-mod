@@ -1,0 +1,30 @@
+machine RevModule /* Abstract machine for an incompatible module revision. The current identifiers are updated and the earlier identifier remains available. */
+
+sees RevCtx
+
+variables
+  phase /* Current processing phase. */
+  kept /* Earlier public identifiers remain available. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_kept kept∈BOOL
+  @remain kept=TRUE /* The revision does not withdraw the earlier identifier. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ current
+  @init_kept kept ≔ TRUE
+  end
+
+  event revise /* Update the module identifiers. The earlier identifier is a parameter and is not removed. */
+  any earlier
+  where
+  @grd_phase phase=current
+  @grd_earlier earlier∈Ident
+  then
+  @act_phase phase ≔ updated
+  end
+
+end

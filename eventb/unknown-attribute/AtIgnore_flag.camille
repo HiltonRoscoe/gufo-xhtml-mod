@@ -1,0 +1,36 @@
+machine AtIgnore_flag /* Superposition refinement. phase is retained. ignoredFlag is new. */
+
+refines AtIgnore
+
+sees AtCtx
+
+variables
+  phase /* Current processing phase. */
+  ignoredFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag ignoredFlag∈BOOL
+  @glue phase=ignored⇔ignoredFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_flag ignoredFlag ≔ FALSE
+  end
+
+  event ignoreAttribute /* Refines the abstract event and sets the flag. */
+  refines ignoreAttribute
+  any agent recognized
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_recognized_type recognized∈BOOL
+  @grd_recognized recognized=FALSE
+  then
+  @act_phase phase ≔ ignored
+  @act_flag ignoredFlag ≔ TRUE
+  end
+
+end

@@ -1,0 +1,41 @@
+machine QrRef_flag /* Superposition refinement. phase and sameSem are retained. qualifiedFlag is new. */
+
+refines QrRef
+
+sees QrCtx
+
+variables
+  phase /* Current processing phase. */
+  sameSem /* Attribute semantics stay the same when the reference is qualified. */
+  qualifiedFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_same sameSem∈BOOL
+  @same sameSem=TRUE /* Qualification does not change the attribute semantics. */
+  @typing_flag qualifiedFlag∈BOOL
+  @glue phase=qualified⇔qualifiedFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ plain
+  @init_same sameSem ≔ TRUE
+  @init_flag qualifiedFlag ≔ FALSE
+  end
+
+  event qualify /* Refines the abstract event and sets the flag. */
+  refines qualify
+  any additional included
+  where
+  @grd_phase phase=plain
+  @grd_additional_type additional∈BOOL
+  @grd_additional additional=TRUE
+  @grd_included_type included∈BOOL
+  @grd_included included=TRUE
+  then
+  @act_phase phase ≔ qualified
+  @act_flag qualifiedFlag ≔ TRUE
+  end
+
+end

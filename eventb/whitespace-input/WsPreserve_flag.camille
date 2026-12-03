@@ -1,0 +1,49 @@
+machine WsPreserve_flag /* Refinement. default and preserve are two guards for the same preserved after-state. */
+
+refines WsPreserve
+
+sees WsCtx
+
+variables
+  phase /* Retained from WsPreserve. */
+  preservedFlag /* Concrete flag for preserved input whitespace. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag preservedFlag∈BOOL
+  @glue phase=kept⇔preservedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ input
+  @init_flag preservedFlag ≔ FALSE
+  end
+
+  event preserveDefault /* xml:space default has the same after-state as preserve. */
+  refines preserve
+  any agent mode
+  where
+  @grd_phase phase=input
+  @grd_agent agent∈Agent
+  @grd_mode_type mode∈Space
+  @grd_mode mode=default
+  then
+  @act_phase phase ≔ kept
+  @act_flag preservedFlag ≔ TRUE
+  end
+
+  event preserveExplicit /* xml:space preserve keeps the same after-state. */
+  refines preserve
+  any agent mode
+  where
+  @grd_phase phase=input
+  @grd_agent agent∈Agent
+  @grd_mode_type mode∈Space
+  @grd_mode mode=preserve
+  then
+  @act_phase phase ≔ kept
+  @act_flag preservedFlag ≔ TRUE
+  end
+
+end

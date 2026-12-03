@@ -15,3 +15,12 @@ extracted/
 Thumbs.db
 .DS_Store
 references/*.pdf
+# Rodin saves are generated from Camille. eventb/ keeps the .camille source.
+*.buc
+*.bum
+*.bpr
+*.bps
+*.bpo
+*.bcm
+*.bcc
+

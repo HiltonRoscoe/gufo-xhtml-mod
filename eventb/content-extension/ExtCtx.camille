@@ -1,0 +1,13 @@
+context ExtCtx /* Phase is machine state for extending a content model. No element class is in this closure. */
+
+sets
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  before
+  extended
+
+axioms
+  @phases partition(Phase,{before},{extended}) /* The two phases are distinct and exhaust Phase. */
+
+end

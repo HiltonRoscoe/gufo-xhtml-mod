@@ -1,0 +1,14 @@
+context WfCtx /* Carrier sets for the well-formedness evaluation. Agent stands for the user-agent kind. Phase is machine state. */
+
+sets
+  Agent /* Individuals of the user-agent kind. The Rodin name is Agent so the component does not redeclare the class. */
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  pending
+  evaluated
+
+axioms
+  @phases partition(Phase,{pending},{evaluated}) /* The two phases are distinct and exhaust Phase. */
+
+end

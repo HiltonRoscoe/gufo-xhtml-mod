@@ -1,0 +1,29 @@
+machine MisUse /* Abstract machine for using an XHTML-namespace-qualified attribute on an element that is already in the XHTML namespace. The after-state is the error. */
+
+sees MisCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ plain
+  end
+
+  event noteMisuse /* Record the qualified-attribute error. */
+  any onXhtml qualified
+  where
+  @grd_phase phase=plain
+  @grd_element_type onXhtml∈BOOL
+  @grd_element onXhtml=TRUE
+  @grd_qualified_type qualified∈BOOL
+  @grd_qualified qualified=TRUE
+  then
+  @act_phase phase ≔ misuse
+  end
+
+end

@@ -1,0 +1,28 @@
+machine ValCheck /* Abstract machine for validation. The event is enabled only when the agent claims to validate, and it completes the check. It does not store a valid or invalid verdict. */
+
+sees ValCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ idle
+  end
+
+  event validate /* Validate against the referenced schema when the agent claims to be validating. The validation class stays an abstract individual type. */
+  any agent claim
+  where
+  @grd_phase phase=idle
+  @grd_agent agent∈Agent
+  @grd_claim_type claim∈BOOL
+  @grd_claim claim=TRUE
+  then
+  @act_phase phase ≔ checked
+  end
+
+end

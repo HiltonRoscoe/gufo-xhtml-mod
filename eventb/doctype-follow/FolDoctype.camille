@@ -1,0 +1,28 @@
+machine FolDoctype /* Abstract machine for a document type that takes up the updated module functionality. Its identifiers are updated. */
+
+sees FolCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ current
+  end
+
+  event follow /* Update a document type identifier when the document type takes the updated module functionality. */
+  any wants earlier
+  where
+  @grd_phase phase=current
+  @grd_wants_type wants∈BOOL
+  @grd_wants wants=TRUE
+  @grd_earlier earlier∈Ident
+  then
+  @act_phase phase ≔ updated
+  end
+
+end

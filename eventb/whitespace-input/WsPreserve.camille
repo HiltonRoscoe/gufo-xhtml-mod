@@ -1,0 +1,26 @@
+machine WsPreserve /* Abstract machine for input whitespace. On input, whitespace is preserved. The concrete machine shows that default and preserve share this after-state. */
+
+sees WsCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ input
+  end
+
+  event preserve /* Preserve whitespace on input. */
+  any agent
+  where
+  @grd_phase phase=input
+  @grd_agent agent∈Agent
+  then
+  @act_phase phase ≔ kept
+  end
+
+end
