@@ -1,0 +1,13 @@
+context MisCtx /* Phase is machine state for the qualified-attribute error. No situation class is in this closure. */
+
+sets
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  plain
+  misuse
+
+axioms
+  @phases partition(Phase,{plain},{misuse}) /* The two phases are distinct and exhaust Phase. */
+
+end

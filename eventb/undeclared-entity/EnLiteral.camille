@@ -1,0 +1,30 @@
+machine EnLiteral /* Abstract machine for that entity reference. The after-state is literal rendering of the reference characters. */
+
+sees EnCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event renderLiteral /* Render an undeclared non-predefined entity reference as its source characters. */
+  any agent predefined declared
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_predefined_type predefined∈BOOL
+  @grd_predefined predefined=FALSE
+  @grd_declared_type declared∈BOOL
+  @grd_declared declared=FALSE
+  then
+  @act_phase phase ≔ literal
+  end
+
+end

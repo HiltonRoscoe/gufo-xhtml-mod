@@ -1,0 +1,30 @@
+machine UrMark /* Abstract machine for unrenderable recognized characters. The after-state makes the abnormal rendering visible. */
+
+sees UrCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event markAbnormal /* Mark rendering as visibly abnormal for a recognized character that cannot be rendered. */
+  any agent recognized renderable
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_recognized_type recognized∈BOOL
+  @grd_recognized recognized=TRUE
+  @grd_renderable_type renderable∈BOOL
+  @grd_renderable renderable=FALSE
+  then
+  @act_phase phase ≔ abnormal
+  end
+
+end

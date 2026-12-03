@@ -1,0 +1,33 @@
+machine QrRef /* Abstract machine for an attribute from an included module used on an added element. The reference is namespace-qualified and the attribute semantics stay the same. */
+
+sees QrCtx
+
+variables
+  phase /* Current processing phase. */
+  sameSem /* Attribute semantics stay the same when the reference is qualified. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_same sameSem∈BOOL
+  @same sameSem=TRUE /* Qualification does not change the attribute semantics. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ plain
+  @init_same sameSem ≔ TRUE
+  end
+
+  event qualify /* Qualify an included attribute used on an added element. */
+  any additional included
+  where
+  @grd_phase phase=plain
+  @grd_additional_type additional∈BOOL
+  @grd_additional additional=TRUE
+  @grd_included_type included∈BOOL
+  @grd_included included=TRUE
+  then
+  @act_phase phase ≔ qualified
+  end
+
+end

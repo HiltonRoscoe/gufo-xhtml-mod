@@ -1,0 +1,38 @@
+machine UrMark_flag /* Superposition refinement. phase is retained. abnormalFlag is new. */
+
+refines UrMark
+
+sees UrCtx
+
+variables
+  phase /* Current processing phase. */
+  abnormalFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag abnormalFlag∈BOOL
+  @glue phase=abnormal⇔abnormalFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_flag abnormalFlag ≔ FALSE
+  end
+
+  event markAbnormal /* Refines the abstract event and sets the flag. */
+  refines markAbnormal
+  any agent recognized renderable
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_recognized_type recognized∈BOOL
+  @grd_recognized recognized=TRUE
+  @grd_renderable_type renderable∈BOOL
+  @grd_renderable renderable=FALSE
+  then
+  @act_phase phase ≔ abnormal
+  @act_flag abnormalFlag ≔ TRUE
+  end
+
+end

@@ -1,0 +1,28 @@
+machine ExtModel /* Abstract machine for a content-model extension. Elements and attributes required before the extension stay required. */
+
+sees ExtCtx
+
+variables
+  phase /* Current processing phase. */
+  retained /* Original requirements stay in force after extension. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_retained retained∈BOOL
+  @remain retained=TRUE /* Extension does not drop an original requirement. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ before
+  @init_retained retained ≔ TRUE
+  end
+
+  event extend /* Extend a content model without dropping an original requirement. */
+  where
+  @grd_phase phase=before
+  then
+  @act_phase phase ≔ extended
+  end
+
+end

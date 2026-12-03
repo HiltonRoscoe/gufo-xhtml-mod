@@ -1,0 +1,36 @@
+machine ExtModel_flag /* Superposition refinement. phase and retained are retained. extendedFlag is new. */
+
+refines ExtModel
+
+sees ExtCtx
+
+variables
+  phase /* Current processing phase. */
+  retained /* Original requirements stay in force after extension. */
+  extendedFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_retained retained∈BOOL
+  @remain retained=TRUE /* Extension does not drop an original requirement. */
+  @typing_flag extendedFlag∈BOOL
+  @glue phase=extended⇔extendedFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ before
+  @init_retained retained ≔ TRUE
+  @init_flag extendedFlag ≔ FALSE
+  end
+
+  event extend /* Refines the abstract event and sets the flag. */
+  refines extend
+  where
+  @grd_phase phase=before
+  then
+  @act_phase phase ≔ extended
+  @act_flag extendedFlag ≔ TRUE
+  end
+
+end

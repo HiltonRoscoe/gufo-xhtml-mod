@@ -1,0 +1,18 @@
+context WsCtx /* Carrier sets for input whitespace. Space is the xml:space value, machine state, not an OWL enumeration. */
+
+sets
+  Agent /* Individuals of the user-agent kind. */
+  Phase /* Input phase. Machine state. */
+  Space /* The xml:space value seen on input. Machine state. */
+
+constants
+  input
+  kept
+  default
+  preserve
+
+axioms
+  @phases partition(Phase,{input},{kept}) /* The two phases are distinct and exhaust Phase. */
+  @spaces partition(Space,{default},{preserve}) /* The two xml:space values are distinct and exhaust Space. */
+
+end

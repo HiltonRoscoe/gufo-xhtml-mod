@@ -1,0 +1,14 @@
+context UrCtx /* Carrier sets for a recognized character or character reference that cannot be rendered. */
+
+sets
+  Agent /* Individuals of the user-agent kind. The Rodin name is Agent so the component does not redeclare the class. */
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  pending
+  abnormal
+
+axioms
+  @phases partition(Phase,{pending},{abnormal}) /* The two phases are distinct and exhaust Phase. */
+
+end

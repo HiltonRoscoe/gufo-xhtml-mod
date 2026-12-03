@@ -35,10 +35,13 @@ ontology/provisions.tsv        requirement rows from that extraction
 cq/foundational-cq.ttl         spine imports
 cq/modules-cq.ttl              domain questions
 docs/clause-map.md             edition, reference rows, and leaves
+eventb/                        Camille machines for the behavioral sentences
 tests are under src/test/java
 skills/ontology-inconsistency-triage/
 ci/gate.ps1
 ```
+
+Event-B source is the Camille text under `eventb/`. Each directory is one context, one abstract machine, and one concrete machine. `eventb/xhtml-behavior-coverage.ttl` is the registry. It imports the Event-B coverage vocabulary and does not import the spine. The spine does not import the registry. Rodin XML is generated in CI and is not committed.
 
 The spine declares no domain class. Domain classes live in `ontology/framework.ttl` and `ontology/conformance.ttl`. For each construct that also exists in another ontology, the reference row is in the spine comment and in `docs/clause-map.md` before the axiom. This ontology does not import a wave-10 sibling. Do not add classes to another specification's namespace.
 

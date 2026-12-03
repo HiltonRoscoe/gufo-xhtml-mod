@@ -1,0 +1,28 @@
+machine ElContinue /* Abstract machine for an unrecognized element. The event continues with the children. */
+
+sees ElCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event continueChildren /* Continue with the children of an unrecognized element. */
+  any agent recognized
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  @grd_recognized_type recognized∈BOOL
+  @grd_recognized recognized=FALSE
+  then
+  @act_phase phase ≔ continued
+  end
+
+end

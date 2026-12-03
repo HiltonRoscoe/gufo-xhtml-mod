@@ -1,0 +1,14 @@
+context ValCtx /* Carrier sets for schema validation by a user agent that claims to validate. */
+
+sets
+  Agent /* Individuals of the user-agent kind. The Rodin name is Agent so the component does not redeclare the class. */
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  idle
+  checked
+
+axioms
+  @phases partition(Phase,{idle},{checked}) /* The two phases are distinct and exhaust Phase. */
+
+end

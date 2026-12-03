@@ -1,0 +1,14 @@
+context ElCtx /* Carrier sets for processing an element the user agent does not recognize. */
+
+sets
+  Agent /* Individuals of the user-agent kind. The Rodin name is Agent so the component does not redeclare the class. */
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  pending
+  continued
+
+axioms
+  @phases partition(Phase,{pending},{continued}) /* The two phases are distinct and exhaust Phase. */
+
+end

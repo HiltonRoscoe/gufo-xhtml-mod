@@ -1,0 +1,14 @@
+context FolCtx /* Ident stands for public-identifier individuals of a document type that follows a module revision. */
+
+sets
+  Ident /* Individuals of the public-identifier class. */
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  current
+  updated
+
+axioms
+  @phases partition(Phase,{current},{updated}) /* The two phases are distinct and exhaust Phase. */
+
+end

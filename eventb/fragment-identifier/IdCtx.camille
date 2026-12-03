@@ -1,0 +1,14 @@
+context IdCtx /* Carrier sets for fragment-identifier recognition while a document is processed as generic XML. */
+
+sets
+  Agent /* Individuals of the user-agent kind. The Rodin name is Agent so the component does not redeclare the class. */
+  Phase /* Processing phase. Machine state, not an OWL class. */
+
+constants
+  pending
+  onlyId
+
+axioms
+  @phases partition(Phase,{pending},{onlyId}) /* The two phases are distinct and exhaust Phase. */
+
+end

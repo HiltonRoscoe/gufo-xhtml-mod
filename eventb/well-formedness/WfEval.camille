@@ -1,0 +1,26 @@
+machine WfEval /* Abstract machine for the user-agent obligation to parse and evaluate a document for well-formedness. The event completes. It does not store a chosen well-formed or ill-formed verdict. */
+
+sees WfCtx
+
+variables
+  phase /* Current processing phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event evaluate /* Complete the well-formedness evaluation. The event type stays in the ontology. */
+  any agent
+  where
+  @grd_phase phase=pending
+  @grd_agent agent∈Agent
+  then
+  @act_phase phase ≔ evaluated
+  end
+
+end

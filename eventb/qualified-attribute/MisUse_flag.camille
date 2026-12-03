@@ -1,0 +1,37 @@
+machine MisUse_flag /* Superposition refinement. phase is retained. misuseFlag is new. */
+
+refines MisUse
+
+sees MisCtx
+
+variables
+  phase /* Current processing phase. */
+  misuseFlag /* Concrete flag for the after-state. Not an OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag misuseFlag∈BOOL
+  @glue phase=misuse⇔misuseFlag=TRUE /* Gluing invariant. The concrete flag is true exactly in the after-phase. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ plain
+  @init_flag misuseFlag ≔ FALSE
+  end
+
+  event noteMisuse /* Refines the abstract event and sets the flag. */
+  refines noteMisuse
+  any onXhtml qualified
+  where
+  @grd_phase phase=plain
+  @grd_element_type onXhtml∈BOOL
+  @grd_element onXhtml=TRUE
+  @grd_qualified_type qualified∈BOOL
+  @grd_qualified qualified=TRUE
+  then
+  @act_phase phase ≔ misuse
+  @act_flag misuseFlag ≔ TRUE
+  end
+
+end
